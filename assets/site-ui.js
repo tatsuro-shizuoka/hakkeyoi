@@ -129,4 +129,27 @@
       openDlg();
     }
   });
+
+  /* Affiliate tag / partner link helper (set IDs locally or via window.HAKKEYOI_CONFIG without committing private IDs) */
+  var HAKKEYOI_AFFILIATE = window.HAKKEYOI_CONFIG || { amazonTag: '', a8WrapPrefix: '' };
+  if(HAKKEYOI_AFFILIATE.amazonTag){
+    var amzLinks = document.querySelectorAll('a[data-amz]');
+    for(var i = 0; i < amzLinks.length; i++){
+      var a = amzLinks[i];
+      var href = a.getAttribute('href') || '';
+      if(href.indexOf('tag=') === -1){
+        a.setAttribute('href', href + (href.indexOf('?') === -1 ? '?' : '&') + 'tag=' + encodeURIComponent(HAKKEYOI_AFFILIATE.amazonTag));
+      }
+    }
+  }
+  if(HAKKEYOI_AFFILIATE.a8WrapPrefix){
+    var a8Links = document.querySelectorAll('a[data-a8]');
+    for(var j = 0; j < a8Links.length; j++){
+      var l = a8Links[j];
+      var orig = l.getAttribute('href') || '';
+      if(orig && orig.indexOf(HAKKEYOI_AFFILIATE.a8WrapPrefix) !== 0){
+        l.setAttribute('href', HAKKEYOI_AFFILIATE.a8WrapPrefix + encodeURIComponent(orig));
+      }
+    }
+  }
 })();
