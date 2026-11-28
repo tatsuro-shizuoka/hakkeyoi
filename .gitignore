@@ -1,0 +1,7 @@
+# Internal / non-public operational directories — NEVER commit to GitHub
+sumo-media-internal/
+*.md
+!README.md
+.DS_Store
+__pycache__/
+*.tmp
