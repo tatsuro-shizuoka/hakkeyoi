@@ -1,0 +1,1142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Shops &amp; Map — HAKKEYOI | Grand Sumo in English</title>
+    <meta name="description" content="Where to eat chanko, buy sumo goods and stand on a dohyo: 18 verified places around Ryogoku, Asakusa, Ginza and Osaka, on one map." />
+    <link rel="canonical" href="https://hakkeyoi-sumo.vercel.app/shops.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Shippori+Mincho:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #0c0a09;
+        --bg-raise: #141110;
+        --bg-card: #171310;
+        --line: #2b2521;
+        --line-soft: #211c19;
+        --ink: #f2ede6;
+        --ink-dim: #c9c0b4;
+        --ink-mute: #9a8f82;
+        --vermillion: #e03a1e;
+        --gold: #c9a227;
+        --gold-soft: #e3c566;
+        --radius: 14px;
+        --font-display: "Archivo", "Helvetica Neue", sans-serif;
+        --font-body: "Newsreader", Georgia, serif;
+        --font-jp: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+        --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-body);
+        font-size: 17px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      /* Film grain over the flat dark ground */
+      body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 60;
+        opacity: .05;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.9'/%3E%3C/svg%3E");
+      }
+      ::selection { background: var(--vermillion); color: #fff; }
+      a { color: inherit; }
+      img, iframe { max-width: 100%; }
+
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Global nav ---------- */
+      .site-nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(12, 10, 9, .92);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 20px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        min-height: 58px;
+      }
+      .wordmark {
+        font-family: var(--font-display);
+        font-weight: 900;
+        font-size: 19px;
+        letter-spacing: .04em;
+        text-decoration: none;
+        white-space: nowrap;
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+      }
+      .wordmark .jp {
+        font-family: var(--font-jp);
+        font-weight: 700;
+        font-size: 13px;
+        color: var(--gold);
+        letter-spacing: .18em;
+      }
+      .wordmark .dot { color: var(--vermillion); }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        margin-left: auto;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+      }
+      .nav-links::-webkit-scrollbar { display: none; }
+      .nav-links a {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        text-decoration: none;
+        color: var(--ink-dim);
+        padding: 10px 11px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        white-space: nowrap;
+        border-bottom: 2px solid transparent;
+      }
+      .nav-links a:hover { color: var(--ink); }
+      .nav-links a[aria-current="page"] {
+        color: var(--gold-soft);
+        border-bottom-color: var(--gold);
+      }
+      .nav-cta {
+        flex: none;
+        font-family: var(--font-display) !important;
+        font-weight: 700;
+        font-size: 12.5px !important;
+        letter-spacing: .06em;
+        background: var(--gold);
+        color: #171106 !important;
+        border-radius: 999px;
+        padding: 9px 16px !important;
+        min-height: 38px !important;
+        border-bottom: none !important;
+        margin-left: 8px;
+      }
+      .nav-cta:hover { background: var(--gold-soft); }
+
+      /* ---------- Meta bar ---------- */
+      .meta-bar {
+        border-bottom: 1px solid var(--line-soft);
+        font-family: var(--font-mono);
+        font-size: 11.5px;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+        color: var(--ink-mute);
+      }
+      .meta-bar .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+      }
+      .meta-bar .here { color: var(--gold-soft); }
+      .meta-bar .verified { color: var(--ink-dim); }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 44px 0 8px; }
+      .hero-kicker {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: .22em;
+        text-transform: uppercase;
+        color: var(--vermillion);
+        margin: 0 0 14px;
+        font-weight: 600;
+      }
+      .hero h1 {
+        font-family: var(--font-display);
+        font-weight: 900;
+        font-size: clamp(42px, 8.5vw, 88px);
+        line-height: .98;
+        letter-spacing: -.02em;
+        margin: 0 0 6px;
+        text-transform: uppercase;
+      }
+      .hero h1 .amp { color: var(--vermillion); }
+      .hero h1 .jp-line {
+        display: block;
+        font-family: var(--font-jp);
+        font-weight: 700;
+        font-size: clamp(17px, 3.4vw, 26px);
+        letter-spacing: .34em;
+        color: var(--gold);
+        text-transform: none;
+        margin-top: 14px;
+      }
+      .hero-lede {
+        max-width: 640px;
+        font-size: 19px;
+        line-height: 1.65;
+        color: var(--ink-dim);
+        margin: 20px 0 0;
+      }
+      .hero-lede strong { color: var(--ink); font-weight: 600; }
+      .hero-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 34px;
+        margin: 26px 0 30px;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        color: var(--ink-mute);
+      }
+      .hero-stats b {
+        display: block;
+        font-family: var(--font-display);
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: 0;
+        color: var(--ink);
+        text-transform: none;
+        margin-bottom: 2px;
+      }
+      .hero-stats b .u { color: var(--gold); }
+
+      /* ---------- Map hero ---------- */
+      .map-frame {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        background: var(--bg-raise);
+      }
+      .map-frame iframe {
+        display: block;
+        width: 100%;
+        height: min(62vh, 560px);
+        min-height: 380px;
+        border: 0;
+      }
+      .map-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+        margin: 18px 0 6px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 14px;
+        letter-spacing: .03em;
+        text-decoration: none;
+        border-radius: 999px;
+        padding: 12px 22px;
+        min-height: 48px;
+        border: 1px solid transparent;
+        cursor: pointer;
+      }
+      .btn-gold { background: var(--gold); color: #171106; }
+      .btn-gold:hover { background: var(--gold-soft); }
+      .btn-ghost { border-color: var(--line); color: var(--ink-dim); background: transparent; }
+      .btn-ghost:hover { border-color: var(--gold); color: var(--ink); }
+      .map-note {
+        font-family: var(--font-mono);
+        font-size: 11.5px;
+        letter-spacing: .06em;
+        color: var(--ink-mute);
+        margin: 0;
+      }
+
+      /* ---------- Filter chips ---------- */
+      .filters {
+        position: sticky;
+        top: 58px;
+        z-index: 40;
+        background: rgba(12, 10, 9, .94);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line-soft);
+        margin-top: 34px;
+      }
+      .filters .wrap {
+        display: flex;
+        gap: 8px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+      }
+      .filters .wrap::-webkit-scrollbar { display: none; }
+      .chip {
+        flex: none;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: .07em;
+        text-transform: uppercase;
+        color: var(--ink-dim);
+        background: transparent;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 10px 16px;
+        min-height: 44px;
+        cursor: pointer;
+      }
+      .chip .n { color: var(--gold); margin-left: 5px; }
+      .chip:hover { border-color: var(--gold); color: var(--ink); }
+      .chip[aria-pressed="true"] {
+        background: var(--gold);
+        border-color: var(--gold);
+        color: #171106;
+        font-weight: 600;
+      }
+      .chip[aria-pressed="true"] .n { color: #171106; }
+
+      /* ---------- Category sections ---------- */
+      .cat { padding: 46px 0 6px; }
+      .cat-head {
+        display: flex;
+        align-items: baseline;
+        gap: 16px;
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 12px;
+        margin-bottom: 8px;
+      }
+      .cat-num {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: .14em;
+        color: var(--vermillion);
+        font-weight: 600;
+      }
+      .cat-head h2 {
+        font-family: var(--font-display);
+        font-weight: 800;
+        font-size: clamp(24px, 4.6vw, 36px);
+        letter-spacing: -.01em;
+        line-height: 1.1;
+        margin: 0;
+      }
+      .cat-head .jp {
+        font-family: var(--font-jp);
+        color: var(--gold);
+        font-size: 15px;
+        letter-spacing: .22em;
+        margin-left: auto;
+        white-space: nowrap;
+      }
+      .cat-intro {
+        max-width: 660px;
+        color: var(--ink-dim);
+        font-size: 17.5px;
+        margin: 14px 0 22px;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      @media (min-width: 720px) {
+        .cards { grid-template-columns: 1fr 1fr; }
+      }
+      @media (min-width: 1080px) {
+        .cards { grid-template-columns: 1fr 1fr 1fr; }
+      }
+      .card {
+        background: var(--bg-card);
+        border: 1px solid var(--line-soft);
+        border-radius: var(--radius);
+        padding: 20px 20px 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .card-top {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .card-idx {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: .08em;
+        color: #171106;
+        background: var(--gold);
+        border-radius: 6px;
+        padding: 3px 7px;
+        margin-top: 3px;
+        flex: none;
+      }
+      .card h3 {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 19px;
+        line-height: 1.25;
+        letter-spacing: -.005em;
+        margin: 0;
+      }
+      .card-area {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        color: var(--ink-mute);
+        margin: 3px 0 0;
+      }
+      .card-desc {
+        font-size: 16.5px;
+        line-height: 1.6;
+        color: var(--ink-dim);
+        margin: 0;
+      }
+      .card-pick {
+        margin: 0;
+        font-size: 15.5px;
+        line-height: 1.55;
+        color: var(--ink-dim);
+        border-top: 1px dashed var(--line);
+        padding-top: 10px;
+      }
+      .card-pick .lbl {
+        display: block;
+        font-family: var(--font-mono);
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+        color: var(--vermillion);
+        margin-bottom: 3px;
+      }
+      .card-pick span.txt { color: var(--ink); }
+      .card-meta {
+        margin-top: auto;
+        border-top: 1px solid var(--line-soft);
+        padding-top: 12px;
+        display: grid;
+        gap: 5px;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        line-height: 1.5;
+        color: var(--ink-mute);
+      }
+      .card-meta .row { display: flex; gap: 9px; }
+      .card-meta .k {
+        flex: none;
+        width: 52px;
+        color: var(--gold);
+        letter-spacing: .1em;
+        font-size: 10.5px;
+        font-weight: 600;
+        padding-top: 2px;
+      }
+      .card-meta .v { color: var(--ink-dim); }
+      .card-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        margin-top: 12px;
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 13.5px;
+        letter-spacing: .02em;
+        color: var(--gold-soft);
+        text-decoration: none;
+        min-height: 40px;
+      }
+      .card-link:hover { color: var(--gold); text-decoration: underline; text-underline-offset: 4px; }
+      .card-link .arr { transition: transform .18s ease; }
+      .card-link:hover .arr { transform: translateX(3px); }
+
+      .is-hidden { display: none !important; }
+      .no-results {
+        font-family: var(--font-mono);
+        font-size: 13px;
+        color: var(--ink-mute);
+        padding: 30px 0;
+      }
+
+      /* ---------- Practical notes ---------- */
+      .notes {
+        margin: 54px 0 0;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 26px 24px;
+        background: var(--bg-raise);
+      }
+      .notes h2 {
+        font-family: var(--font-display);
+        font-weight: 800;
+        font-size: 22px;
+        margin: 0 0 6px;
+        letter-spacing: -.005em;
+      }
+      .notes .jp { font-family: var(--font-jp); color: var(--gold); font-size: 13px; letter-spacing: .2em; margin-left: 10px; }
+      .notes ul { margin: 12px 0 0; padding-left: 20px; color: var(--ink-dim); font-size: 16.5px; }
+      .notes li { margin-bottom: 8px; }
+      .notes a { color: var(--gold-soft); }
+      .notes strong { color: var(--ink); }
+
+      /* ---------- Footer ---------- */
+      footer {
+        margin-top: 64px;
+        border-top: 1px solid var(--line);
+        padding: 34px 0 44px;
+      }
+      .foot-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 26px 48px;
+        align-items: flex-start;
+      }
+      .foot-brand .wordmark { font-size: 22px; }
+      .foot-brand p {
+        font-family: var(--font-mono);
+        font-size: 11.5px;
+        letter-spacing: .08em;
+        color: var(--ink-mute);
+        margin: 8px 0 0;
+        text-transform: uppercase;
+      }
+      .foot-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 18px;
+        margin-left: auto;
+      }
+      .foot-nav a {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        color: var(--ink-dim);
+        text-decoration: none;
+        padding: 8px 2px;
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .foot-nav a:hover { color: var(--gold-soft); }
+      .foot-x {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 14px;
+        color: var(--ink);
+        text-decoration: none;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 10px 18px;
+        min-height: 44px;
+      }
+      .foot-x:hover { border-color: var(--gold); }
+      .foot-x svg { width: 15px; height: 15px; fill: currentColor; }
+      .foot-fine {
+        margin-top: 28px;
+        padding-top: 16px;
+        border-top: 1px solid var(--line-soft);
+        font-family: var(--font-mono);
+        font-size: 11px;
+        letter-spacing: .05em;
+        color: var(--ink-mute);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 24px;
+      }
+
+      @media (max-width: 640px) {
+        .hero { padding-top: 30px; }
+        .map-frame iframe { min-height: 340px; height: 52vh; }
+        .cat-head .jp { display: none; }
+        .card { padding: 18px 16px 14px; }
+        /* Nav reflows to two rows instead of scrolling sideways */
+        .nav-inner { flex-wrap: wrap; gap: 0 14px; padding-top: 6px; padding-bottom: 2px; }
+        .nav-links {
+          order: 2;
+          flex: 1 1 100%;
+          margin-left: 0;
+          flex-wrap: wrap;
+          overflow-x: visible;
+        }
+        .nav-links a { padding: 8px 9px; min-height: 40px; }
+        .nav-cta { margin-left: 4px; }
+        /* Filter chips wrap instead of scrolling sideways */
+        .filters { top: 105px; }
+        .filters .wrap { flex-wrap: wrap; overflow-x: visible; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .card-link .arr { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Global nav -->
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a class="wordmark" href="index.html">HAKKEYOI<span class="dot">.</span><span class="jp">相撲</span></a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="index.html">Home</a>
+          <a href="banzuke.html">Banzuke</a>
+          <a href="wrestlers.html">Wrestlers</a>
+          <a href="basics.html">Basics</a>
+          <a href="history.html">History</a>
+          <a href="watch.html">Watch</a>
+          <a href="shops.html" aria-current="page">Shops &amp; Map</a>
+          <a class="nav-cta" href="watch.html">Tickets</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Meta bar -->
+    <div class="meta-bar">
+      <div class="wrap">
+        <span class="here">Section · Shops &amp; Map</span>
+        <span class="verified">List verified · Nov 2026</span>
+        <span>18 places · Ryogoku-centred</span>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero: the map is the page -->
+      <section class="hero">
+        <div class="wrap">
+          <p class="hero-kicker">Ryogoku &amp; beyond — eat, buy, see</p>
+          <h1>Shops <span class="amp">&amp;</span> Map
+            <span class="jp-line">両国を歩く</span>
+          </h1>
+          <p class="hero-lede">
+            Sumo town is walkable. Within a few streets of Ryogoku Kokugikan you can eat the
+            stew the wrestlers eat, buy the cushions they sit on, and watch morning practice
+            through a stable window — <strong>all 18 places below are checked and open</strong>,
+            plotted on one map.
+          </p>
+          <div class="hero-stats" aria-label="List summary">
+            <div><b>18</b>Verified places</div>
+            <div><b>4</b>Chanko restaurants</div>
+            <div><b>5</b>Goods &amp; souvenir shops</div>
+            <div><b>9</b>Museums &amp; experiences</div>
+            <div><b>3<span class="u">+</span></b>Areas beyond Ryogoku</div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              title="HAKKEYOI — Sumo Shops & Food Map (Google My Maps)"
+              src="https://www.google.com/maps/d/embed?mid=11n8MCxersQTxl5dGA5s_g_npTtKKg5E"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="map-actions">
+            <a class="btn btn-gold" href="https://www.google.com/maps/d/viewer?mid=11n8MCxersQTxl5dGA5s_g_npTtKKg5E" target="_blank" rel="noopener">Open in Google Maps
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+            <p class="map-note">Free to save to your own Google account — pins are grouped by category.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category filter -->
+      <div class="filters" role="group" aria-label="Filter places by category">
+        <div class="wrap">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All places<span class="n">18</span></button>
+          <button class="chip" type="button" data-filter="chanko" aria-pressed="false">Chanko restaurants<span class="n">4</span></button>
+          <button class="chip" type="button" data-filter="goods" aria-pressed="false">Goods &amp; souvenirs<span class="n">5</span></button>
+          <button class="chip" type="button" data-filter="see" aria-pressed="false">Museums &amp; experiences<span class="n">9</span></button>
+        </div>
+      </div>
+
+      <div class="wrap">
+
+        <!-- ============ CHANKO ============ -->
+        <section class="cat" data-cat="chanko" aria-labelledby="cat-chanko">
+          <div class="cat-head">
+            <span class="cat-num">01 / EAT</span>
+            <h2 id="cat-chanko">Chanko restaurants</h2>
+            <span class="jp">ちゃんこ</span>
+          </div>
+          <p class="cat-intro">
+            Chanko is the wrestlers' one-pot stew — everything a stable eats, in one pot.
+            These four Ryogoku houses are run by, or descend from, the men who cooked it professionally.
+          </p>
+          <div class="cards">
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">01</span>
+                <div>
+                  <h3>Chanko Kirishima — Ryogoku Main Branch</h3>
+                  <p class="card-area">Ryogoku · 1 min from station</p>
+                </div>
+              </div>
+              <p class="card-desc">Founded by former ozeki Kirishima, serving the Mutsu-beya stable's own recipe one minute from Ryogoku Station. The signature broth blends pork and chicken stock with a hint of yuzu-koshu — milder than it looks, and very moreish.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Kirishima-flavour chanko hotpot; the lunch paper-pot set — rare among chanko houses, solo diners are welcome.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">11:30–15:00, 17:00–22:00</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Mondays (also Tuesdays Jun–Aug)</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥ · chanko from ¥3,520 / person</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">2-13-7 Ryogoku, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A1%E3%82%83%E3%82%93%E3%81%93%E9%9C%A7%E5%B3%B6+%E4%B8%A1%E5%9B%BD%E6%9C%AC%E5%BA%97+%E5%A2%A8%E7%94%B0%E5%8C%BA%E4%B8%A1%E5%9B%BD2-13-7" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">02</span>
+                <div>
+                  <h3>Chanko Kawasaki</h3>
+                  <p class="card-area">Ryogoku · 3 min from west exit</p>
+                </div>
+              </div>
+              <p class="card-desc">A chanko institution founded in 1937 by former wrestler Yokoteyama. It has kept a single recipe for decades: a clear chicken-broth, soy-sauce chanko lifted by tororo kelp. No variations, no shortcuts — dinner only, small and serious.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">The meidai chanko — the one and only soy-sauce chanko, exactly as stables served it.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">17:00–21:00 (Sat until 20:30)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Wednesdays, Sundays</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">2-13-1 Ryogoku, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A1%E3%82%83%E3%82%93%E3%81%93%E5%B7%9D%EF%A8%91+%E5%A2%A8%E7%94%B0%E5%8C%BA%E4%B8%A1%E5%9B%BD2-13-1" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">03</span>
+                <div>
+                  <h3>Sumo Chaya Terao</h3>
+                  <p class="card-area">Ryogoku · 2 min from station</p>
+                </div>
+              </div>
+              <p class="card-desc">Run by the eldest of the famous Izutsu brothers — elder brother of sekiwake Terao — two minutes from Ryogoku Station. The clean chicken-broth pot is built around hand-kneaded minced chicken, and Terao's kesho-mawashi hangs on display.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Chicken-broth chanko with handmade minced chicken.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">Lunch 11:30–13:30 (Tue/Wed/Thu/Sat/Sun) · Dinner 17:00–22:00</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Mondays (open daily during Tokyo tournaments)</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">1F, 2-16-5 Ryogoku, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%9B%B8%E6%92%B2%E8%8C%B6%E5%B1%8B+%E5%AF%BA%E5%B0%BE+%E5%A2%A8%E7%94%B0%E5%8C%BA%E4%B8%A1%E5%9B%BD2-16-5" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">04</span>
+                <div>
+                  <h3>Chanko Ohuchi</h3>
+                  <p class="card-area">Ryogoku</p>
+                </div>
+              </div>
+              <p class="card-desc">A house of about 30 years with ties to former ozeki Ouchiyama, keeping the traditional “soppu-daki” style alive: chicken and cabbage in a concentrated broth. Chanko as it was before the variations multiplied. Dinner only.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Chicken soppu-daki chanko (¥3,500).</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">17:30–21:00</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Sundays &amp; holidays (open during Tokyo tournaments)</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">2-9-6 Ryogoku, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A1%E3%82%83%E3%82%93%E3%81%93%E5%A4%A7%E5%86%85+%E5%A2%A8%E7%94%B0%E5%8C%BA%E4%B8%A1%E5%9B%BD2-9-6" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ============ GOODS ============ -->
+        <section class="cat" data-cat="goods" aria-labelledby="cat-goods">
+          <div class="cat-head">
+            <span class="cat-num">02 / BUY</span>
+            <h2 id="cat-goods">Sumo goods &amp; souvenirs</h2>
+            <span class="jp">お土産</span>
+          </div>
+          <p class="cat-intro">
+            Skip the generic souvenir stands. These are the arena's own shop, the outfitters the
+            wrestlers actually use, and the museum shops where sumo goods come with real art behind them.
+          </p>
+          <div class="cards">
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">05</span>
+                <div>
+                  <h3>Kokugikan Official Shop (Sumo Meihinkan)</h3>
+                  <p class="card-area">Inside Ryogoku Kokugikan</p>
+                </div>
+              </div>
+              <p class="card-desc">The arena's own souvenir shop, open on weekday mornings-to-afternoons even when no tournament is on. Arena exclusives only — this is the one place for goods you cannot buy anywhere else.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Kokugikan yakitori snacks, tegata handprint cards (¥370), the washi-paper picture banzuke (¥670), cheering towels, wrestler cookies.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">10:00–15:00 weekdays (tournament days: ticket-holders only)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Weekends, holidays, New Year</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">Inside Ryogoku Kokugikan, 1-3-28 Yokoami, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%9B%B8%E6%92%B2%E9%8A%98%E5%93%81%E9%A4%A8+%E4%B8%A1%E5%9B%BD%E5%9B%BD%E6%8A%80%E9%A4%A8+%E5%A2%A8%E7%94%B0%E5%8C%BA%E6%A8%AA%E7%B6%B21-3-28" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">06</span>
+                <div>
+                  <h3>Ryogoku Takahashi</h3>
+                  <p class="card-area">Ryogoku</p>
+                </div>
+              </div>
+              <p class="card-desc">A futon shop from 1912 that became Ryogoku's sumo-goods headquarters — often called the widest range in the neighbourhood. It still supplies wrestlers' real zabuton cushions and tabi.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Wrestler-grade zabuton cushions; handmade gassai-bukuro pouches wrestlers carry in their kimono sleeves; noren, towels, stationery.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">9:30–18:30</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Sundays &amp; holidays</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">4-31-15 Ryogoku, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%A1%E5%9B%BD+%E9%AB%99%E3%81%AF%E3%81%97+%E5%A2%A8%E7%94%B0%E5%8C%BA%E4%B8%A1%E5%9B%BD4-31-15" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">07</span>
+                <div>
+                  <h3>Lion-do (King-Size Clothing)</h3>
+                  <p class="card-area">Ryogoku</p>
+                </div>
+              </div>
+              <p class="card-desc">The wrestlers' own outfitter since 1907: everything starts at 100&nbsp;cm waists and runs to 10L, much of it made in Japan. If you wear larger sizes, this shop alone is worth the trip to Ryogoku.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Sumo-pattern boxer briefs and giant tees — genuinely only-in-Ryogoku souvenirs.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">9:30–18:30</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Sundays &amp; holidays</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">4-30-10 Ryogoku, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%E5%A0%82+%E5%A2%A8%E7%94%B0%E5%8C%BA%E4%B8%A1%E5%9B%BD4-30-10" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">08</span>
+                <div>
+                  <h3>Sumida Noren</h3>
+                  <p class="card-area">Ryogoku · inside Edo Noren</p>
+                </div>
+              </div>
+              <p class="card-desc">The souvenir corner of the Ryogoku tourist information desk, inside the Edo Noren hall right by the station. A handy one-stop for Sumida-only gifts when time is short.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Sumo masks, Kokugikan yakitori packs and Hokusai goods under one roof.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">Desk hours vary — check on the day</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">1F, Ryogoku Edo Noren, 1-3-20 Yokoami, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%99%E3%81%BF%E3%81%A0%E3%81%AE%E3%82%8C%E3%82%93+%E4%B8%A1%E5%9B%BD+%E6%B1%9F%E6%88%B8NOREN+%E5%A2%A8%E7%94%B0%E5%8C%BA%E6%A8%AA%E7%B6%B21-3-20" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">09</span>
+                <div>
+                  <h3>Sumida Hokusai Museum Shop</h3>
+                  <p class="card-area">Ryogoku · 5 min from Kokugikan</p>
+                </div>
+              </div>
+              <p class="card-desc">The Hokusai museum's first-floor shop, open to non-ticket-holders. Edo artists drew wrestlers obsessively, so this is where ukiyo-e sumo goods come with real provenance.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Ukiyo-e postcards, files and original designs — including sumo wrestler prints.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">9:30–17:30</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Mondays (following weekday if a holiday), New Year</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">2-7-2 Kamezawa, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%99%E3%81%BF%E3%81%A0%E5%8C%97%E6%96%8E%E7%BE%8E%E8%A1%93%E9%A4%A8+%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97+%E5%A2%A8%E7%94%B0%E5%8C%BA%E4%BA%80%E6%B3%BD2-7-2" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ============ SEE ============ -->
+        <section class="cat" data-cat="see" aria-labelledby="cat-see">
+          <div class="cat-head">
+            <span class="cat-num">03 / SEE</span>
+            <h2 id="cat-see">Museums &amp; experiences</h2>
+            <span class="jp">観る・体験</span>
+          </div>
+          <p class="cat-intro">
+            No tournament ticket? No problem. Watch real practice for free, stand on a full-size
+            ring, or take in a dinner-theatre bout — nine ways into the world beyond the arena.
+          </p>
+          <div class="cards">
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">10</span>
+                <div>
+                  <h3>Sumo Museum</h3>
+                  <p class="card-area">Inside Ryogoku Kokugikan</p>
+                </div>
+              </div>
+              <p class="card-desc">The Japan Sumo Association's own museum inside the Kokugikan — and it is free. Rotating displays of kesho-mawashi aprons, woodblock prints and champion memorabilia. On non-tournament weekdays it is quiet and unhurried: the best free hour in sumo.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Kesho-mawashi aprons and ukiyo-e sumo prints on display.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">10:00–16:30 (last admission 16:00); tournament days 12:30–16:00, ticket-holders only</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Weekends &amp; holidays outside tournaments</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">Free</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">Inside Ryogoku Kokugikan, 1-3-28 Yokoami, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%9B%B8%E6%92%B2%E5%8D%9A%E7%89%A9%E9%A4%A8+%E4%B8%A1%E5%9B%BD%E5%9B%BD%E6%8A%80%E9%A4%A8+%E5%A2%A8%E7%94%B0%E5%8C%BA%E6%A8%AA%E7%B6%B21-3-28" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">11</span>
+                <div>
+                  <h3>Edo-Tokyo Museum</h3>
+                  <p class="card-area">Ryogoku · next to the Kokugikan</p>
+                </div>
+              </div>
+              <p class="card-desc">Tokyo's big history museum, reopened in March 2026 after a four-year renovation. Its Edo-period galleries are the context every sumo fan needs — the city, the theatres and the crowds that turned sumo into mass entertainment.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Full-scale Edo streetscapes in the permanent exhibition.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">9:30–17:30 (Sat until 19:30)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Mondays, New Year</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥ · paid admission</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">1-4-1 Yokoami, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B1%9F%E6%88%B8%E6%9D%B1%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%A4%A8+%E5%A2%A8%E7%94%B0%E5%8C%BA%E6%A8%AA%E7%B6%B21-4-1" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">12</span>
+                <div>
+                  <h3>Ryogoku Edo Noren</h3>
+                  <p class="card-area">Ryogoku Station</p>
+                </div>
+              </div>
+              <p class="card-desc">An Edo-street food hall attached to Ryogoku Station, wrapped around a full-size dohyo at its centre. Stand on the ring, take the photo, then eat chanko inside — a Kirishima branch is here. Sumo atmosphere with no ticket and no reservation.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">A photo on the life-size dohyo; chanko at the restaurants inside.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">10:00–23:00 (individual shops vary)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">January 1–2</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">Free entry (food extra)</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">1-3-20 Yokoami, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=-%E4%B8%A1%E5%9B%BD-+%E6%B1%9F%E6%88%B8NOREN+%E5%A2%A8%E7%94%B0%E5%8C%BA%E6%A8%AA%E7%B6%B21-3-20" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">13</span>
+                <div>
+                  <h3>JR Ryogoku Station — Yokozuna Portraits &amp; Handprints</h3>
+                  <p class="card-area">Ryogoku · inside the west gates</p>
+                </div>
+              </div>
+              <p class="card-desc">The sumo tour starts before you leave the station: inside the west-exit ticket gates hang huge framed portraits of past yokozuna — Wakanohana, Chiyonofuji, Hakuho, Musashimaru, Mienoumi — plus wrestler handprints and a rikishi sculpted from bottle caps.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">The yokozuna portrait gallery inside the west gate.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">Whenever the station is open — the display sits inside the west-exit ticket gates</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">Free (¥160 platform ticket if not travelling)</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">JR Ryogoku Station, Yokoami, Sumida-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%A1%E5%9B%BD%E9%A7%85+JR+%E6%A8%AA%E7%B6%B1%E8%82%96%E5%83%8F%E7%94%BB" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">14</span>
+                <div>
+                  <h3>Arashio-beya — Morning Practice Viewing</h3>
+                  <p class="card-area">Nihonbashi-Hamacho</p>
+                </div>
+              </div>
+              <p class="card-desc">Tokyo's most open stable: anyone can watch morning practice (approx. 7:30–9:00) through the street-side windows, free, no booking. Rules: be quiet, no flash — and always check the stable's calendar first; there is no practice during tournaments or tours.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">Asa-geiko through the stable window — real training, metres away.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">Practice viewing approx. 7:30–9:00 on scheduled days (check the stable calendar)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Irregular — no practice during tournaments, tours and rest weeks</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">Free</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">2-47-2 Nihonbashi-Hamacho, Chuo-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%8D%92%E6%B1%90%E9%83%A8%E5%B1%8B+%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%97%A5%E6%9C%AC%E6%A9%8B%E6%B5%9C%E7%94%BA2-47-2" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">15</span>
+                <div>
+                  <h3>Asakusa Sumo Club</h3>
+                  <p class="card-area">Asakusa</p>
+                </div>
+              </div>
+              <p class="card-desc">A show restaurant made for visitors: ex-wrestlers bout on a real ring, an English-speaking host explains everything, chanko is all-you-can-eat, and brave guests can challenge a wrestler. Four two-hour shows daily — book ahead.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">The sumo show with chanko meal and souvenir photo.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">12:00–22:30 (shows 12:00 / 15:00 / 18:00 / 20:30; reservation required)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Irregular days</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥¥ · from ¥16,000 incl. meal, a drink, photo &amp; souvenir bag</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">1F, 2-10-12 Asakusa, Taito-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B5%85%E8%8D%89%E7%9B%B8%E6%92%B2%E9%83%A8%E5%B1%8B+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%892-10-12" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">16</span>
+                <div>
+                  <h3>Asakusa Sumo Club ANNEX</h3>
+                  <p class="card-area">Asakusa · 3 min from the main club</p>
+                </div>
+              </div>
+              <p class="card-desc">The club's second ring, in a basement venue three minutes away, with its own full-size ring and four shows a day. Premium plans trade the chanko for sukiyaki with free-flowing drinks.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">The sukiyaki plan — and being photographed wearing a ceremonial kesho-mawashi.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">12:00–22:30 (shows 12:00 / 15:00 / 18:00 / 20:30; reservation required)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Irregular days</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥¥</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">B1F, 2-11-7 Asakusa, Taito-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B5%85%E8%8D%89%E7%9B%B8%E6%92%B2%E9%83%A8%E5%B1%8B+%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9+%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%892-11-7" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">17</span>
+                <div>
+                  <h3>THE SUMO LIVE RESTAURANT Hirakuza — Ginza Tokyo</h3>
+                  <p class="card-area">Ginza</p>
+                </div>
+              </div>
+              <p class="card-desc">Opened January 2026: kaiseki dinner theatre around a ring stage, with tournament-style bouts by former professionals, audience challenges and a photo session on the dohyo at the end.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">The evening show (17:00–19:00) with kaiseki dinner.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">Shows at 17:00 (some days also 12:00 and 20:30; check the calendar)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Irregular days (booking required)</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥¥ · ¥15,000–27,000 by seat, incl. meal</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">B1F, Prime Ginza Yanagidori Bldg., 1-9-13 Ginza, Chuo-ku, Tokyo</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A5%E6%A5%BD%E5%BA%A7+GINZA+TOKYO+%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%8A%80%E5%BA%A71-9-13" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="card-idx">18</span>
+                <div>
+                  <h3>THE SUMO HALL Hirakuza Osaka</h3>
+                  <p class="card-area">Namba, Osaka</p>
+                </div>
+              </div>
+              <p class="card-desc">The Osaka flagship on the top floor of Namba Parks: a theatrical sumo show with former professionals, hands-on workshops on selected days. The Haru-basho trip essential.</p>
+              <p class="card-pick"><span class="lbl">Don't miss</span><span class="txt">The evening show — and the souvenir shop (11:00–17:00), open even without a show ticket.</span></p>
+              <div class="card-meta">
+                <div class="row"><span class="k">HOURS</span><span class="v">11:00–23:00 (souvenir shop 11:00–17:00; shows from 17:00)</span></div>
+                <div class="row"><span class="k">CLOSED</span><span class="v">Tuesdays (open in peak season), New Year</span></div>
+                <div class="row"><span class="k">PRICE</span><span class="v">¥¥¥ · show tickets</span></div>
+                <div class="row"><span class="k">ADDR</span><span class="v">8F, Namba Parks, 2-10-70 Nambanaka, Naniwa-ku, Osaka</span></div>
+              </div>
+              <a class="card-link" href="https://www.google.com/maps/search/?api=1&amp;query=THE+SUMO+HALL+%E6%97%A5%E6%A5%BD%E5%BA%A7+OSAKA+%E3%81%AA%E3%82%93%E3%81%B0%E3%83%91%E3%83%BC%E3%82%AF%E3%82%B9" target="_blank" rel="noopener">Open in Google Maps <span class="arr" aria-hidden="true">→</span></a>
+            </article>
+
+          </div>
+        </section>
+
+        <p class="no-results is-hidden" id="noResults">No places in this category.</p>
+
+        <!-- Practical notes -->
+        <aside class="notes" aria-labelledby="notes-h">
+          <h2 id="notes-h">Before you go<span class="jp">ご注意</span></h2>
+          <ul>
+            <li><strong>Hours bend around tournaments.</strong> Many Ryogoku restaurants open on their usual closing day during the January, May and September Tokyo basho — and close for rest weeks afterwards. Check the map pin or the shop before a special trip.</li>
+            <li><strong>Show venues are reservation-only in practice</strong> — Asakusa Sumo Club and both Hirakuza halls book out on tournament weekends.</li>
+            <li><strong>Shopping from home?</strong> The Japan Sumo Association's official online store, <a href="https://www.sumo.or.jp/Chokuhan/index/" target="_blank" rel="noopener">SuMALL</a>, sells cheering towels, acrylic stands and wrestler goods — it has no storefront, so it lives here rather than on the map.</li>
+            <li><strong>Closed for good:</strong> two famous names are deliberately not on this list — Chanko Tomoegata (closed May 2025) and Kappo Yoshiba (closed May 2024). If an older guidebook sends you there, it is out of date.</li>
+          </ul>
+        </aside>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <a class="wordmark" href="index.html">HAKKEYOI<span class="dot">.</span><span class="jp">相撲</span></a>
+            <p>Grand sumo, in English</p>
+          </div>
+          <nav class="foot-nav" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="banzuke.html">Banzuke</a>
+            <a href="wrestlers.html">Wrestlers</a>
+            <a href="basics.html">Basics</a>
+            <a href="history.html">History</a>
+            <a href="watch.html">Watch</a>
+            <a href="shops.html">Shops &amp; Map</a>
+          </nav>
+          <a class="foot-x" href="https://x.com/hakkeyoi_japan" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></svg>
+            @hakkeyoi_japan
+          </a>
+        </div>
+        <div class="foot-fine">
+          <span>© 2026 HAKKEYOI</span>
+          <span>Shop details verified Nov 2026 — hours and prices may change</span>
+          <span>Map data © Google</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+        var sections = Array.prototype.slice.call(document.querySelectorAll(".cat"));
+        chips.forEach(function (chip) {
+          chip.addEventListener("click", function () {
+            var f = chip.getAttribute("data-filter");
+            chips.forEach(function (c) {
+              c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+            });
+            sections.forEach(function (s) {
+              var show = f === "all" || s.getAttribute("data-cat") === f;
+              s.classList.toggle("is-hidden", !show);
+            });
+            if (f !== "all") {
+              var target = document.querySelector('.cat[data-cat="' + f + '"]');
+              if (target) {
+                var nav = document.querySelector(".site-nav");
+                var bar = document.querySelector(".filters");
+                var offset = (nav ? nav.offsetHeight : 58) + (bar ? bar.offsetHeight : 0) + 10;
+                var y = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                window.scrollTo({ top: y, behavior: "smooth" });
+              }
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

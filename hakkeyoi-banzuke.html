@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<link rel="canonical" href="https://hakkeyoi-sumo.vercel.app/banzuke.html" />
+<title>Banzuke — The Official Sumo Rankings | HAKKEYOI</title>
+<meta name="description" content="The full Makuuchi banzuke for the Kyushu Basho, November 2026: all 42 top-division wrestlers, East and West, with final records — plus the movers who will reshape the next sheet." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0c0a09;
+    --bg-raise:#14100d;
+    --bg-sheet:#100d0b;
+    --line:#2b2320;
+    --line-soft:#1f1a17;
+    --ink:#f2e9d8;
+    --ink-dim:#c9bda6;
+    --muted:#9a8d78;
+    --verm:#e03a1e;
+    --gold:#c9a227;
+    --gold-hi:#e6c964;
+    --head-h:57px;
+    --tier-h:41px;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Newsreader", Georgia, serif;
+    font-size:17px; line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* film grain */
+  .grain{
+    position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.055;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  a{ color:inherit; }
+  .jp{ font-family:"Shippori Mincho", serif; }
+  .mono{ font-family:"IBM Plex Mono", ui-monospace, monospace; font-feature-settings:"tnum" 1; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:0 20px; }
+
+  /* ---------- global nav ---------- */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(12,10,9,.92); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-top{
+    display:flex; align-items:center; gap:16px;
+    min-height:var(--head-h); padding:6px 0;
+  }
+  .wordmark{
+    font-family:"Archivo", sans-serif; font-weight:900; letter-spacing:.02em;
+    font-size:21px; text-decoration:none; white-space:nowrap; line-height:1;
+  }
+  .wordmark .dot{ color:var(--verm); }
+  .wordmark small{
+    display:block; font-family:"IBM Plex Mono", monospace; font-weight:500;
+    font-size:9.5px; letter-spacing:.24em; color:var(--muted); margin-top:3px;
+  }
+  .nav-cta{ margin-left:auto; display:flex; align-items:center; gap:10px; }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font-family:"Archivo", sans-serif; font-weight:700; font-size:14px;
+    border-radius:999px; padding:10px 20px; min-height:40px;
+    text-decoration:none; border:1px solid transparent; cursor:pointer;
+    transition:background .15s ease, color .15s ease, border-color .15s ease;
+  }
+  .btn-gold{ background:var(--gold); color:#171106; }
+  .btn-gold:hover{ background:var(--gold-hi); }
+  .btn-ghost{ border-color:var(--line); color:var(--ink); background:transparent; }
+  .btn-ghost:hover{ border-color:var(--gold); color:var(--gold-hi); }
+  .btn-verm{ background:var(--verm); color:#fff5ef; }
+  .btn-verm:hover{ background:#ef4c30; }
+  .btn-sm{ padding:7px 15px; min-height:36px; font-size:13px; }
+  nav.sections{
+    display:flex; flex-wrap:wrap; gap:2px 4px;
+    padding:0 0 9px;
+  }
+  nav.sections a{
+    font-family:"Archivo", sans-serif; font-size:13px; font-weight:600;
+    letter-spacing:.04em; text-decoration:none; color:var(--ink-dim);
+    padding:8px 11px; border-radius:6px; min-height:36px;
+    display:inline-flex; align-items:center;
+  }
+  nav.sections a:hover{ color:var(--ink); }
+  nav.sections a[aria-current="page"]{
+    color:var(--ink);
+    box-shadow:inset 0 -2px 0 var(--verm);
+    border-radius:6px 6px 0 0;
+  }
+  /* meta bar */
+  .metabar{
+    border-bottom:1px solid var(--line-soft);
+    font-family:"IBM Plex Mono", monospace; font-size:11.5px;
+    letter-spacing:.06em; color:var(--muted); text-transform:uppercase;
+  }
+  .metabar .wrap{
+    display:flex; flex-wrap:wrap; gap:6px 22px; padding-top:9px; padding-bottom:9px;
+  }
+  .metabar b{ color:var(--gold); font-weight:600; }
+
+  /* ---------- page head ---------- */
+  .pagehead{ padding:52px 0 8px; }
+  .kicker{
+    font-family:"IBM Plex Mono", monospace; font-size:12px; letter-spacing:.28em;
+    text-transform:uppercase; color:var(--verm); margin:0 0 14px;
+    display:flex; align-items:center; gap:12px;
+  }
+  .kicker::after{ content:""; height:1px; flex:1; background:var(--line); }
+  h1.display{
+    font-family:"Archivo", sans-serif; font-weight:900;
+    font-size:clamp(46px, 10vw, 104px); line-height:.92; letter-spacing:-.02em;
+    margin:0;
+  }
+  h1.display .jp{
+    font-family:"Shippori Mincho", serif; font-weight:800;
+    color:var(--gold); letter-spacing:.04em;
+  }
+  .lede{
+    font-size:clamp(18px, 2.4vw, 21px); line-height:1.6; color:var(--ink-dim);
+    max-width:44em; margin:22px 0 0;
+  }
+  .lede strong{ color:var(--ink); font-weight:500; }
+  .factrail{
+    display:grid; grid-template-columns:repeat(2, 1fr); gap:1px;
+    background:var(--line-soft); border:1px solid var(--line-soft);
+    margin:34px 0 0;
+  }
+  .fact{ background:var(--bg-raise); padding:16px 18px; }
+  .fact .flabel{
+    font-family:"IBM Plex Mono", monospace; font-size:10.5px; letter-spacing:.2em;
+    text-transform:uppercase; color:var(--muted); margin:0 0 6px;
+  }
+  .fact .fvalue{
+    font-family:"Archivo", sans-serif; font-weight:700; font-size:17px; line-height:1.3; margin:0;
+  }
+  .fact .fvalue .mono{ font-weight:600; color:var(--gold-hi); }
+  .fact .fsub{ font-size:14.5px; color:var(--muted); margin:3px 0 0; }
+  @media (min-width:760px){ .factrail{ grid-template-columns:repeat(4, 1fr); } }
+
+  /* ---------- section heads ---------- */
+  .sechead{ margin:56px 0 20px; }
+  .sechead .kicker{ margin-bottom:10px; }
+  h2{
+    font-family:"Archivo", sans-serif; font-weight:800;
+    font-size:clamp(27px, 4.6vw, 40px); line-height:1.05; letter-spacing:-.015em; margin:0;
+  }
+  h2 .jp{ color:var(--gold); font-weight:800; }
+  .secsub{ color:var(--muted); font-size:16.5px; max-width:42em; margin:10px 0 0; }
+
+  /* ---------- movers ---------- */
+  .movers{ display:grid; gap:1px; background:var(--line-soft); border:1px solid var(--line-soft); }
+  @media (min-width:760px){ .movers{ grid-template-columns:1fr 1fr; } }
+  .mover{
+    background:var(--bg-raise); padding:15px 18px;
+    display:grid; grid-template-columns:auto 1fr auto; gap:6px 14px; align-items:baseline;
+    text-decoration:none;
+  }
+  .mover:hover{ background:#191310; }
+  .mover .arrow{
+    font-family:"Archivo", sans-serif; font-weight:900; font-size:19px; line-height:1;
+  }
+  .mover.up .arrow{ color:var(--gold); }
+  .mover.down .arrow{ color:var(--verm); }
+  .mover .mname{ font-family:"Archivo", sans-serif; font-weight:700; font-size:17.5px; }
+  .mover .mname .jp{ color:var(--ink-dim); font-weight:600; font-size:15px; margin-left:7px; }
+  .mover .mtag{
+    grid-column:2; font-size:14.5px; color:var(--muted); line-height:1.45;
+  }
+  .mover .mrec{
+    font-family:"IBM Plex Mono", monospace; font-weight:600; font-size:16px;
+    font-feature-settings:"tnum" 1; text-align:right;
+  }
+  .mover .mrec small{
+    display:block; font-size:10px; letter-spacing:.14em; color:var(--muted);
+    text-transform:uppercase; font-weight:500; margin-top:2px;
+  }
+  .mover.up .mrec{ color:var(--gold-hi); }
+  .mover.down .mrec{ color:#f0866f; }
+
+  /* ---------- the sheet ---------- */
+  .sheet{
+    border:1px solid var(--line); background:var(--bg-sheet);
+    margin-top:6px;
+  }
+  .sheet-cols{
+    display:grid; grid-template-columns:1fr 52px 1fr;
+    font-family:"IBM Plex Mono", monospace; font-size:10.5px; letter-spacing:.22em;
+    text-transform:uppercase; color:var(--muted);
+    padding:11px 14px 9px; border-bottom:1px solid var(--line);
+  }
+  .sheet-cols .c-rank{ text-align:center; }
+  .sheet-cols .c-west{ text-align:right; }
+  .tier{ position:relative; }
+  .tier-bar{
+    position:sticky; top:var(--header-h, 148px); z-index:20;
+    display:flex; align-items:baseline; gap:12px;
+    background:#1c130c; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    padding:9px 14px; min-height:var(--tier-h);
+  }
+  .tier:first-of-type .tier-bar{ border-top:none; }
+  .tier-bar .t-en{
+    font-family:"Archivo", sans-serif; font-weight:800; font-size:15px;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--gold-hi);
+  }
+  .tier-bar .t-jp{ font-family:"Shippori Mincho", serif; font-weight:800; font-size:17px; color:var(--ink); }
+  .tier-bar .t-note{
+    margin-left:auto; font-family:"IBM Plex Mono", monospace; font-size:10.5px;
+    letter-spacing:.08em; color:var(--muted); text-transform:uppercase; text-align:right;
+  }
+  .brow{
+    display:grid; grid-template-columns:1fr 52px 1fr;
+    border-bottom:1px solid var(--line-soft); align-items:stretch;
+  }
+  .brow:last-child{ border-bottom:none; }
+  .cell{ padding:10px 14px; min-width:0; display:flex; flex-direction:column; justify-content:center; }
+  .cell.east{ text-align:left; }
+  .cell.west{ text-align:right; align-items:flex-end; }
+  .cell.rank{
+    align-items:center; text-align:center; padding:10px 2px;
+    border-left:1px solid var(--line-soft); border-right:1px solid var(--line-soft);
+    background:rgba(201,162,39,.045);
+  }
+  .rankcode{
+    font-family:"IBM Plex Mono", monospace; font-weight:600; font-size:13px;
+    color:var(--gold); letter-spacing:.03em; white-space:nowrap;
+  }
+  .rankcode small{ display:block; font-size:9px; color:var(--muted); letter-spacing:.18em; margin-top:2px; }
+  .wname{
+    font-family:"Archivo", sans-serif; font-weight:700; font-size:16.5px; line-height:1.2;
+    overflow-wrap:break-word;
+  }
+  .wname .jp{ font-family:"Shippori Mincho", serif; font-weight:600; color:var(--ink-dim); font-size:14.5px; margin-left:6px; white-space:nowrap; }
+  .cell.west .wname .jp{ margin-left:0; margin-right:6px; }
+  .wmeta{
+    display:flex; align-items:baseline; gap:10px; margin-top:3px; flex-wrap:wrap;
+  }
+  .cell.west .wmeta{ flex-direction:row-reverse; }
+  .wrec{
+    font-family:"IBM Plex Mono", monospace; font-weight:600; font-size:14.5px;
+    font-feature-settings:"tnum" 1; color:var(--ink-dim); white-space:nowrap;
+  }
+  .wrec.kk{ color:var(--gold-hi); }
+  .wrec.mk{ color:#b09a80; }
+  .ctag{
+    font-family:"IBM Plex Mono", monospace; font-size:9.5px; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--muted); border:1px solid var(--line);
+    border-radius:999px; padding:2px 8px; white-space:nowrap;
+  }
+  .champ-tag{
+    font-family:"Archivo", sans-serif; font-weight:800; font-size:10.5px;
+    letter-spacing:.12em; text-transform:uppercase; color:#fff5ef;
+    background:var(--verm); border-radius:999px; padding:3px 10px; white-space:nowrap;
+  }
+  .wnote{ font-size:14px; font-style:italic; color:var(--muted); line-height:1.45; margin-top:4px; max-width:34em; }
+  .cell.empty{ color:var(--muted); font-family:"IBM Plex Mono", monospace; font-size:13px; }
+  .brow.champion{ background:linear-gradient(90deg, rgba(224,58,30,.10), rgba(224,58,30,.02) 55%, transparent); }
+  .sheet-foot{
+    padding:14px; border-top:1px solid var(--line);
+    font-size:14.5px; color:var(--muted); line-height:1.6;
+  }
+  .sheet-foot .mono{ font-size:12.5px; color:var(--ink-dim); }
+  @media (max-width:560px){
+    .sheet-cols{ grid-template-columns:1fr 40px 1fr; padding-left:10px; padding-right:10px; }
+    .brow{ grid-template-columns:1fr 40px 1fr; }
+    .cell{ padding:9px 10px; }
+    .wname{ font-size:14.5px; }
+    .wname .jp{ font-size:12.5px; margin-left:4px; }
+    .wrec{ font-size:13px; }
+    .rankcode{ font-size:11.5px; }
+    .wnote{ font-size:13px; }
+    .tier-bar .t-note{ display:none; }
+  }
+
+  /* ---------- how to read ---------- */
+  .readgrid{ display:grid; gap:1px; background:var(--line-soft); border:1px solid var(--line-soft); }
+  @media (min-width:760px){ .readgrid{ grid-template-columns:repeat(3, 1fr); } }
+  .readcard{ background:var(--bg-raise); padding:22px; }
+  .readcard .rnum{
+    font-family:"IBM Plex Mono", monospace; font-size:11px; letter-spacing:.2em;
+    color:var(--verm); text-transform:uppercase; margin:0 0 10px;
+  }
+  .readcard h3{
+    font-family:"Archivo", sans-serif; font-weight:800; font-size:19px; margin:0 0 8px; line-height:1.2;
+  }
+  .readcard h3 .jp{ color:var(--gold); }
+  .readcard p{ margin:0; font-size:15.5px; color:var(--ink-dim); line-height:1.6; }
+
+  /* ---------- next ---------- */
+  .nextbox{
+    border:1px solid var(--gold); border-radius:14px;
+    padding:26px; margin-top:6px;
+    background:linear-gradient(160deg, rgba(201,162,39,.09), rgba(201,162,39,.02) 60%);
+  }
+  .nextbox h3{
+    font-family:"Archivo", sans-serif; font-weight:800; font-size:23px; margin:0 0 6px;
+  }
+  .nextbox h3 .jp{ color:var(--gold); }
+  .nextbox p{ color:var(--ink-dim); margin:0; max-width:44em; font-size:16.5px; }
+  .nextdates{ display:grid; gap:1px; background:var(--line-soft); border:1px solid var(--line-soft); margin:20px 0; }
+  @media (min-width:760px){ .nextdates{ grid-template-columns:repeat(3, 1fr); } }
+  .ndate{ background:var(--bg-raise); padding:15px 17px; }
+  .ndate .d{
+    font-family:"IBM Plex Mono", monospace; font-weight:600; font-size:16px; color:var(--gold-hi);
+    font-feature-settings:"tnum" 1;
+  }
+  .ndate .d small{ display:block; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--verm); margin-bottom:4px; font-weight:600; }
+  .ndate .what{ font-family:"Archivo", sans-serif; font-weight:700; font-size:15.5px; margin-top:5px; }
+  .ndate .where{ font-size:14px; color:var(--muted); }
+  .cta-row{ display:flex; flex-wrap:wrap; gap:10px; }
+
+  /* ---------- footer ---------- */
+  footer.site{
+    margin-top:76px; border-top:1px solid var(--line);
+    padding:34px 0 46px;
+  }
+  .foot-grid{ display:flex; flex-wrap:wrap; gap:26px 48px; align-items:flex-start; }
+  .foot-nav{ display:flex; flex-wrap:wrap; gap:4px 16px; }
+  .foot-nav a{
+    font-family:"Archivo", sans-serif; font-size:13.5px; font-weight:600;
+    color:var(--ink-dim); text-decoration:none; padding:8px 2px; min-height:36px;
+    display:inline-flex; align-items:center;
+  }
+  .foot-nav a:hover{ color:var(--gold-hi); }
+  .foot-meta{
+    font-family:"IBM Plex Mono", monospace; font-size:11.5px; color:var(--muted);
+    line-height:1.9; letter-spacing:.03em;
+  }
+  .foot-meta a{ color:var(--ink-dim); text-underline-offset:3px; }
+  .foot-meta a:hover{ color:var(--gold-hi); }
+  .xlink{
+    display:inline-flex; align-items:center; gap:9px;
+    font-family:"Archivo", sans-serif; font-weight:700; font-size:14px;
+    border:1px solid var(--line); border-radius:999px; padding:9px 18px; min-height:40px;
+    text-decoration:none;
+  }
+  .xlink:hover{ border-color:var(--gold); color:var(--gold-hi); }
+  .xlink svg{ width:15px; height:15px; fill:currentColor; }
+
+  [id^="row-"]{ scroll-margin-top:calc(var(--header-h, 148px) + 52px); }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav-top">
+      <a class="wordmark" href="index.html">HAKKEYOI<span class="dot">.</span>
+        <small>GRAND SUMO · IN ENGLISH</small>
+      </a>
+      <div class="nav-cta">
+        <a class="btn btn-gold btn-sm" href="https://sumo.pia.jp/en" target="_blank" rel="noopener">Tickets</a>
+      </div>
+    </div>
+    <nav class="sections" aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="banzuke.html" aria-current="page">Banzuke</a>
+      <a href="wrestlers.html">Wrestlers</a>
+      <a href="basics.html">Basics</a>
+      <a href="history.html">History</a>
+      <a href="watch.html">Watch</a>
+      <a href="shops.html">Shops &amp; Map</a>
+    </nav>
+  </div>
+  <div class="metabar">
+    <div class="wrap">
+      <span><b>Banzuke</b> · Rankings</span>
+      <span>Kyushu Basho · Nov 8–22, 2026</span>
+      <span>Fukuoka Kokusai Center</span>
+      <span>Final · Day 15 results</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ======================= PAGE HEAD ======================= -->
+  <section class="pagehead">
+    <p class="kicker">Rankings · Makuuchi Division</p>
+    <h1 class="display">THE<br />BANZUKE <span class="jp">番付</span></h1>
+    <p class="lede">
+      The official ranking sheet for the <strong>November 2026 Kyushu tournament</strong> — all
+      <strong>42 top-division wrestlers</strong>, East and West, with their final records from 15 days
+      in Fukuoka. This sheet is now history: every win and loss on it is already deciding who stands
+      where when the next banzuke is published.
+    </p>
+    <div class="factrail">
+      <div class="fact">
+        <p class="flabel">Champion · Yusho</p>
+        <p class="fvalue">Onosato <span class="jp" style="color:var(--gold)">大の里</span></p>
+        <p class="fsub">13–2 · 7th Emperor's Cup, won in a playoff</p>
+      </div>
+      <div class="fact">
+        <p class="flabel">Next Banzuke Published</p>
+        <p class="fvalue"><span class="mono">Dec 21, 2026</span></p>
+        <p class="fsub">The Hatsu sheet, announced by the JSA</p>
+      </div>
+      <div class="fact">
+        <p class="flabel">Next Tournament</p>
+        <p class="fvalue">Hatsu Basho <span class="jp" style="color:var(--gold)">初場所</span></p>
+        <p class="fsub"><span class="mono" style="color:var(--ink-dim)">Jan 10–24, 2027</span> · Ryogoku Kokugikan, Tokyo</p>
+      </div>
+      <div class="fact">
+        <p class="flabel">Countdown</p>
+        <p class="fvalue"><span class="mono" id="countdown">— days</span></p>
+        <p class="fsub">Until Day 1 of the Hatsu Basho</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= MOVERS ======================= -->
+  <section aria-labelledby="movers-h">
+    <div class="sechead">
+      <p class="kicker">Risers &amp; Fallers</p>
+      <h2 id="movers-h">Movers of the Sheet <span class="jp">昇降</span></h2>
+      <p class="secsub">
+        The Kyushu records that will move the next banzuke most — judged on wins, rank and the
+        special prizes (sansho). Gold records are winning ones: eight wins or more is
+        <em>kachi-koshi</em>, and it is the whole game.
+      </p>
+    </div>
+    <div class="movers">
+      <a class="mover up" href="#row-wakamotoharu">
+        <span class="arrow" aria-hidden="true">▲</span>
+        <span class="mname">Wakamotoharu<span class="jp">若元春</span></span>
+        <span class="mrec">13–2<small>Surged · M7 East</small></span>
+        <span class="mtag">Career-best 13 wins and the Technique Prize — beaten only in the championship playoff.</span>
+      </a>
+      <a class="mover up" href="#row-atamifuji">
+        <span class="arrow" aria-hidden="true">▲</span>
+        <span class="mname">Atamifuji<span class="jp">熱海富士</span></span>
+        <span class="mrec">11–4<small>Surged · Sekiwake W</small></span>
+        <span class="mtag">Outstanding Performance Prize — a new ozeki run begins from sekiwake.</span>
+      </a>
+      <a class="mover up" href="#row-kinbozan">
+        <span class="arrow" aria-hidden="true">▲</span>
+        <span class="mname">Kinbozan<span class="jp">金峰山</span></span>
+        <span class="mrec">11–4<small>Surged · M7 West</small></span>
+        <span class="mtag">Fighting Spirit Prize for Kazakhstan's powerhouse — sanyaku is now in reach.</span>
+      </a>
+      <a class="mover up" href="#row-tamawashi">
+        <span class="arrow" aria-hidden="true">▲</span>
+        <span class="mname">Tamawashi<span class="jp">玉鷲</span></span>
+        <span class="mrec">10–5<small>Surged · M15 East</small></span>
+        <span class="mtag">Fighting Spirit Prize at 41 — the ironman refuses to slide off the sheet.</span>
+      </a>
+      <a class="mover down" href="#row-takayasu">
+        <span class="arrow" aria-hidden="true">▼</span>
+        <span class="mname">Takayasu<span class="jp">高安</span></span>
+        <span class="mrec">3–12<small>Slid · M3 East</small></span>
+        <span class="mtag">The former ozeki's hard fall — twelve losses from the top of the maegashira.</span>
+      </a>
+      <a class="mover down" href="#row-churanoumi">
+        <span class="arrow" aria-hidden="true">▼</span>
+        <span class="mname">Churanoumi<span class="jp">美ノ海</span></span>
+        <span class="mrec">4–11<small>Slid · Komusubi E</small></span>
+        <span class="mtag">A brutal fortnight in sanyaku — straight back down the sheet in January.</span>
+      </a>
+      <a class="mover down" href="#row-shishi">
+        <span class="arrow" aria-hidden="true">▼</span>
+        <span class="mname">Shishi<span class="jp">獅司</span></span>
+        <span class="mrec">0–11–4<small>Slid · M10 East</small></span>
+        <span class="mtag">Withdrew injured without a single win — demotion to Juryo all but certain.</span>
+      </a>
+      <a class="mover down" href="#row-daiseizan">
+        <span class="arrow" aria-hidden="true">▼</span>
+        <span class="mname">Daiseizan<span class="jp">大青山</span></span>
+        <span class="mrec">3–12<small>Slid · M17 East</small></span>
+        <span class="mtag">Bottom of the sheet and twelve losses — the last rung rarely holds.</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================= THE SHEET ======================= -->
+  <section aria-labelledby="sheet-h">
+    <div class="sechead">
+      <p class="kicker">The Full Sheet · Makuuchi</p>
+      <h2 id="sheet-h">Kyushu Basho 2026 — Final <span class="jp">番付表</span></h2>
+      <p class="secsub">
+        Read it like the printed sheet: East on one side, West on the other, rank in the spine.
+        (On paper in Japan, East sits on the right — here East leads from the left, for English
+        reading order.) Records are wins–losses; a third number counts days missed injured.
+      </p>
+    </div>
+
+    <div class="sheet" aria-label="Makuuchi banzuke, Kyushu Basho 2026, with final records">
+      <div class="sheet-cols" aria-hidden="true">
+        <span>East · <span class="jp">東</span></span>
+        <span class="c-rank">Rank</span>
+        <span class="c-west">West · <span class="jp">西</span></span>
+      </div>
+
+      <!-- YOKOZUNA -->
+      <div class="tier">
+        <div class="tier-bar">
+          <span class="t-en">Yokozuna</span><span class="t-jp jp">横綱</span>
+          <span class="t-note">Grand champions · never demoted</span>
+        </div>
+        <div class="brow champion">
+          <div class="cell east">
+            <div class="wname">Onosato<span class="jp">大の里</span></div>
+            <div class="wmeta"><span class="wrec kk">13–2</span><span class="champ-tag">★ Champion</span></div>
+            <p class="wnote">7th Emperor's Cup — won the championship playoff.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">Y</span></div>
+          <div class="cell west">
+            <div class="wname">Hoshoryu<span class="jp">豊昇龍</span></div>
+            <div class="wmeta"><span class="wrec kk">9–6</span><span class="ctag">Mongolia</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- OZEKI -->
+      <div class="tier">
+        <div class="tier-bar">
+          <span class="t-en">Ozeki</span><span class="t-jp jp">大関</span>
+          <span class="t-note">Second rank · kadoban rules apply</span>
+        </div>
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Aonishiki<span class="jp">安青錦</span></div>
+            <div class="wmeta"><span class="wrec mk">7–8</span><span class="ctag">Ukraine</span></div>
+            <p class="wnote">Kadoban — must win in January to keep the rank.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">O</span></div>
+          <div class="cell west">
+            <div class="wname">Kotozakura<span class="jp">琴櫻</span></div>
+            <div class="wmeta"><span class="wrec kk">8–7</span></div>
+          </div>
+        </div>
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Kirishima<span class="jp">霧島</span></div>
+            <div class="wmeta"><span class="wrec kk">10–5</span><span class="ctag">Mongolia</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">O</span></div>
+          <div class="cell west empty" aria-label="No West ozeki">—</div>
+        </div>
+      </div>
+
+      <!-- SEKIWAKE -->
+      <div class="tier">
+        <div class="tier-bar">
+          <span class="t-en">Sekiwake</span><span class="t-jp jp">関脇</span>
+          <span class="t-note">Third rank · the ozeki runway</span>
+        </div>
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Fujinokawa<span class="jp">藤ノ川</span></div>
+            <div class="wmeta"><span class="wrec mk">7–8</span></div>
+            <p class="wnote">His ozeki run ends here — the count restarts in January.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">S</span></div>
+          <div class="cell west" id="row-atamifuji">
+            <div class="wname">Atamifuji<span class="jp">熱海富士</span></div>
+            <div class="wmeta"><span class="wrec kk">11–4</span></div>
+            <p class="wnote">Outstanding Performance Prize — a new ozeki run begins.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- KOMUSUBI -->
+      <div class="tier">
+        <div class="tier-bar">
+          <span class="t-en">Komusubi</span><span class="t-jp jp">小結</span>
+          <span class="t-note">Fourth rank · the sanyaku gate</span>
+        </div>
+        <div class="brow">
+          <div class="cell east" id="row-churanoumi">
+            <div class="wname">Churanoumi<span class="jp">美ノ海</span></div>
+            <div class="wmeta"><span class="wrec mk">4–11</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">K</span></div>
+          <div class="cell west">
+            <div class="wname">Yoshinofuji<span class="jp">義ノ富士</span></div>
+            <div class="wmeta"><span class="wrec mk">7–8</span></div>
+            <p class="wnote">Beat Onosato on Day 1.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAEGASHIRA -->
+      <div class="tier">
+        <div class="tier-bar">
+          <span class="t-en">Maegashira</span><span class="t-jp jp">前頭</span>
+          <span class="t-note">Ranks 1–17 · 33 wrestlers</span>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Asanoyama<span class="jp">朝乃山</span></div>
+            <div class="wmeta"><span class="wrec kk">10–5</span></div>
+            <p class="wnote">Former ozeki climbing back.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">M1</span></div>
+          <div class="cell west">
+            <div class="wname">Fujiryoga<span class="jp">藤凌駕</span></div>
+            <div class="wmeta"><span class="wrec kk">9–6</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Ura<span class="jp">宇良</span></div>
+            <div class="wmeta"><span class="wrec mk">6–9</span></div>
+            <p class="wnote">The acrobat — sumo's most inventive technician.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">M2</span></div>
+          <div class="cell west">
+            <div class="wname">Fujiseiun<span class="jp">藤青雲</span></div>
+            <div class="wmeta"><span class="wrec mk">7–8</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east" id="row-takayasu">
+            <div class="wname">Takayasu<span class="jp">高安</span></div>
+            <div class="wmeta"><span class="wrec mk">3–12</span></div>
+            <p class="wnote">Former ozeki.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">M3</span></div>
+          <div class="cell west">
+            <div class="wname">Hakunofuji<span class="jp">伯乃富士</span></div>
+            <div class="wmeta"><span class="wrec mk">5–10</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Takerufuji<span class="jp">尊富士</span></div>
+            <div class="wmeta"><span class="wrec mk">5–10</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M4</span></div>
+          <div class="cell west">
+            <div class="wname">Daieisho<span class="jp">大栄翔</span></div>
+            <div class="wmeta"><span class="wrec mk">5–10</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Hiradoumi<span class="jp">平戸海</span></div>
+            <div class="wmeta"><span class="wrec mk">4–11</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M5</span></div>
+          <div class="cell west">
+            <div class="wname">Gonoyama<span class="jp">豪ノ山</span></div>
+            <div class="wmeta"><span class="wrec kk">8–7</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Kotoshoho<span class="jp">琴勝峰</span></div>
+            <div class="wmeta"><span class="wrec kk">8–7</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M6</span></div>
+          <div class="cell west">
+            <div class="wname">Kotoeiho<span class="jp">琴栄峰</span></div>
+            <div class="wmeta"><span class="wrec mk">7–2–6</span></div>
+            <p class="wnote">Returned from injury mid-tournament.</p>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east" id="row-wakamotoharu">
+            <div class="wname">Wakamotoharu<span class="jp">若元春</span></div>
+            <div class="wmeta"><span class="wrec kk">13–2</span></div>
+            <p class="wnote">Technique Prize — career-best 13 wins, lost the playoff.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">M7</span></div>
+          <div class="cell west" id="row-kinbozan">
+            <div class="wname">Kinbozan<span class="jp">金峰山</span></div>
+            <div class="wmeta"><span class="wrec kk">11–4</span><span class="ctag">Kazakhstan</span></div>
+            <p class="wnote">Fighting Spirit Prize.</p>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Roga<span class="jp">狼雅</span></div>
+            <div class="wmeta"><span class="wrec kk">10–5</span><span class="ctag">Russia</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M8</span></div>
+          <div class="cell west">
+            <div class="wname">Nishikifuji<span class="jp">錦富士</span></div>
+            <div class="wmeta"><span class="wrec kk">8–7</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Oshoma<span class="jp">欧勝馬</span></div>
+            <div class="wmeta"><span class="wrec mk">7–8</span><span class="ctag">Mongolia</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M9</span></div>
+          <div class="cell west">
+            <div class="wname">Asakoryu<span class="jp">朝紅龍</span></div>
+            <div class="wmeta"><span class="wrec mk">1–10–4</span></div>
+            <p class="wnote">Withdrew injured.</p>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east" id="row-shishi">
+            <div class="wname">Shishi<span class="jp">獅司</span></div>
+            <div class="wmeta"><span class="wrec mk">0–11–4</span><span class="ctag">Ukraine</span></div>
+            <p class="wnote">Withdrew injured.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">M10</span></div>
+          <div class="cell west">
+            <div class="wname">Oho<span class="jp">王鵬</span></div>
+            <div class="wmeta"><span class="wrec kk">9–6</span></div>
+            <p class="wnote">Grandson of Yokozuna Taiho.</p>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Takanosho<span class="jp">隆の勝</span></div>
+            <div class="wmeta"><span class="wrec kk">10–5</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M11</span></div>
+          <div class="cell west">
+            <div class="wname">Asahakuryu<span class="jp">朝白龍</span></div>
+            <div class="wmeta"><span class="wrec kk">11–4</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Ichiyamamoto<span class="jp">一山本</span></div>
+            <div class="wmeta"><span class="wrec kk">9–6</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M12</span></div>
+          <div class="cell west">
+            <div class="wname">Abi<span class="jp">阿炎</span></div>
+            <div class="wmeta"><span class="wrec mk">6–9</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Toshinofuji</div>
+            <div class="wmeta"><span class="wrec kk">8–7</span><span class="ctag">Mongolia</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M13</span></div>
+          <div class="cell west">
+            <div class="wname">Asasuiryu</div>
+            <div class="wmeta"><span class="wrec mk">4–11</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Tokihayate<span class="jp">時疾風</span></div>
+            <div class="wmeta"><span class="wrec kk">8–7</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M14</span></div>
+          <div class="cell west">
+            <div class="wname">Dewanoryu</div>
+            <div class="wmeta"><span class="wrec kk">8–7</span><span class="ctag">Mongolia</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east" id="row-tamawashi">
+            <div class="wname">Tamawashi<span class="jp">玉鷲</span></div>
+            <div class="wmeta"><span class="wrec kk">10–5</span><span class="ctag">Mongolia</span></div>
+            <p class="wnote">Fighting Spirit Prize — the 41-year-old ironman.</p>
+          </div>
+          <div class="cell rank"><span class="rankcode">M15</span></div>
+          <div class="cell west">
+            <div class="wname">Kitanowaka<span class="jp">北の若</span></div>
+            <div class="wmeta"><span class="wrec kk">9–6</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east">
+            <div class="wname">Arashifuji</div>
+            <div class="wmeta"><span class="wrec mk">7–8</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M16</span></div>
+          <div class="cell west">
+            <div class="wname">Kyokukaiyu</div>
+            <div class="wmeta"><span class="wrec kk">8–7</span><span class="ctag">Mongolia</span></div>
+          </div>
+        </div>
+
+        <div class="brow">
+          <div class="cell east" id="row-daiseizan">
+            <div class="wname">Daiseizan<span class="jp">大青山</span></div>
+            <div class="wmeta"><span class="wrec mk">3–12</span><span class="ctag">China</span></div>
+          </div>
+          <div class="cell rank"><span class="rankcode">M17</span></div>
+          <div class="cell west empty" aria-label="No West maegashira 17">—</div>
+        </div>
+      </div>
+
+      <div class="sheet-foot">
+        Records in <span style="color:var(--gold-hi)">gold</span> are winning records (kachi-koshi, 8+ wins);
+        a third figure counts days absent through injury — <span class="mono">0–11–4</span> means no wins,
+        eleven losses, four days out. Below Makuuchi sits Juryo (28 wrestlers) and four more divisions —
+        about 650 professionals on one ladder. Full official sheet, all divisions:
+        <a href="https://www.sumo.or.jp" target="_blank" rel="noopener" style="color:var(--gold-hi)">Japan Sumo Association (official, English)</a>.
+        Rankings and records: Kyushu Basho, November 2026, as published by the JSA.
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= HOW TO READ ======================= -->
+  <section aria-labelledby="read-h">
+    <div class="sechead">
+      <p class="kicker">Reading the Sheet</p>
+      <h2 id="read-h">How a Banzuke Works <span class="jp">読み方</span></h2>
+    </div>
+    <div class="readgrid">
+      <div class="readcard">
+        <p class="rnum">01 · Win or slide</p>
+        <h3>Kachi-koshi <span class="jp">勝ち越し</span></h3>
+        <p>
+          Eight wins from 15 bouts is a winning record — you climb. Seven or fewer is
+          <em>make-koshi</em>, and you fall. There is no off-season protection and no playoffs
+          for position: the sheet is re-cut from scratch after every tournament, purely on records.
+        </p>
+      </div>
+      <div class="readcard">
+        <p class="rnum">02 · The top four ranks</p>
+        <h3>Sanyaku <span class="jp">三役</span></h3>
+        <p>
+          Yokozuna, ozeki, sekiwake and komusubi are the titled ranks. A yokozuna can never be
+          demoted — he retires instead. An ozeki who posts two straight losing records
+          (<em>kadoban</em>) drops; Aonishiki defends his rank in January.
+        </p>
+      </div>
+      <div class="readcard">
+        <p class="rnum">03 · The long ladder</p>
+        <h3>Maegashira <span class="jp">前頭</span></h3>
+        <p>
+          The 33 rank-and-file of the top division fight the champions in the opening days and
+          each other after. A big score low down — Wakamotoharu's 13–2 at M7 — is the fastest
+          way up the sheet, and the surest way to sanyaku by spring.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= NEXT ======================= -->
+  <section aria-labelledby="next-h">
+    <div class="sechead">
+      <p class="kicker">What Happens Next</p>
+      <h2 id="next-h">The Next Sheet Is Already Moving <span class="jp">次</span></h2>
+    </div>
+    <div class="nextbox">
+      <h3>Hatsu Basho 2027 <span class="jp">初場所</span></h3>
+      <p>
+        The Japan Sumo Association publishes the new banzuke on <strong style="color:var(--ink)">December 21, 2026</strong> —
+        every record above, re-cut into January's sheet. Then the year opens at Ryogoku Kokugikan,
+        and general ticket sales start December 5 at the official Ticket Oosumo site. Buy only
+        there: resold tickets can be voided at the gate.
+      </p>
+      <div class="nextdates">
+        <div class="ndate">
+          <span class="d"><small>Tickets on sale</small>Dec 5, 2026 · 10:00 JST</span>
+          <div class="what">General sales open (official)</div>
+          <div class="where">Ticket Oosumo · sumo.pia.jp/en</div>
+        </div>
+        <div class="ndate">
+          <span class="d"><small>New banzuke</small>Dec 21, 2026</span>
+          <div class="what">Hatsu rankings published</div>
+          <div class="where">Japan Sumo Association</div>
+        </div>
+        <div class="ndate">
+          <span class="d"><small>Tournament</small>Jan 10–24, 2027</span>
+          <div class="what">Hatsu Basho · 15 days</div>
+          <div class="where">Ryogoku Kokugikan · Tokyo</div>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="https://sumo.pia.jp/en" target="_blank" rel="noopener">Official tickets →</a>
+        <a class="btn btn-ghost" href="watch.html">Watch &amp; tickets guide</a>
+        <a class="btn btn-ghost" href="wrestlers.html">Meet the wrestlers</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="wordmark" href="index.html" style="font-size:19px;">HAKKEYOI<span class="dot">.</span>
+          <small>GRAND SUMO · IN ENGLISH</small>
+        </a>
+        <p style="color:var(--muted); font-size:15px; max-width:30em; margin:14px 0 0;">
+          A plain-English guide to professional sumo — the rankings, the wrestlers, the tickets,
+          the history. Built from official Japan Sumo Association data.
+        </p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="banzuke.html" aria-current="page">Banzuke</a>
+        <a href="wrestlers.html">Wrestlers</a>
+        <a href="basics.html">Basics</a>
+        <a href="history.html">History</a>
+        <a href="watch.html">Watch</a>
+        <a href="shops.html">Shops &amp; Map</a>
+      </nav>
+      <div>
+        <a class="xlink" href="https://x.com/hakkeyoi_japan" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></svg>
+          @hakkeyoi_japan
+        </a>
+        <p class="foot-meta" style="margin-top:16px;">
+          Rankings &amp; records: Japan Sumo Association (official) · Kyushu Basho, Nov 2026<br />
+          Next banzuke: Dec 21, 2026 · Hatsu Basho: Jan 10–24, 2027, Tokyo
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Keep the sticky tier bars tucked exactly under the sticky site header.
+  (function () {
+    var header = document.querySelector('header.site');
+    function fit() {
+      if (header) {
+        document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+      }
+    }
+    fit();
+    window.addEventListener('resize', fit);
+    window.addEventListener('load', fit);
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(fit); }
+  })();
+
+  // Countdown to Day 1 of the Hatsu Basho (Jan 10, 2027, JST).
+  (function () {
+    var el = document.getElementById('countdown');
+    if (!el) return;
+    var target = new Date('2027-01-10T00:00:00+09:00').getTime();
+    var days = Math.ceil((target - Date.now()) / 86400000);
+    if (days > 1) el.textContent = days + ' days';
+    else if (days === 1) el.textContent = '1 day';
+    else if (days === 0) el.textContent = 'Today';
+    else el.textContent = 'Under way';
+  })();
+</script>
+</body>
+</html>
