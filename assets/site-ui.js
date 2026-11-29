@@ -19,20 +19,42 @@
 
   var header = document.querySelector('header');
   if(!header) return;
-  var nav = header.querySelector('nav.main, nav.nav-links, .nav-cta');
+  var nav = header.querySelector('nav.main, nav.sections, nav.nav-links');
   var btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'hk-search-btn';
   btn.setAttribute('aria-label', 'Search wrestlers, rules, news and shops');
   btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><span>Search</span><span class="hk-search-kbd">⌘K</span>';
 
+  var navTopCta = header.querySelector('.nav-top .nav-cta');
   var ticketCta = header.querySelector('.nav-cta, .tickets, .tickets-pill, .btn-gold');
-  if(ticketCta && ticketCta.parentElement){
-    ticketCta.parentElement.insertBefore(btn, ticketCta);
-  } else if(nav && nav.parentElement){
-    nav.parentElement.appendChild(btn);
+  if(navTopCta){
+    navTopCta.classList.add('hk-top-actions');
+    navTopCta.insertBefore(btn, navTopCta.firstChild);
   } else {
-    header.appendChild(btn);
+    var container = (nav && nav.parentElement) || header.querySelector('.hrow, .nav, .navwrap, .nav-inner, .masthead-in, .wrap') || header;
+    var actions = document.createElement('div');
+    actions.className = 'hk-top-actions';
+    actions.appendChild(btn);
+    if(ticketCta && ticketCta !== btn){
+      actions.appendChild(ticketCta);
+    }
+    if(nav && nav.parentElement === container && nav.nextSibling){
+      container.insertBefore(actions, nav.nextSibling);
+    } else {
+      container.appendChild(actions);
+    }
+  }
+
+  if(nav){
+    var activeLink = nav.querySelector('a[aria-current="page"], a.current');
+    if(activeLink){
+      setTimeout(function(){
+        if(nav.scrollWidth > nav.clientWidth){
+          nav.scrollLeft = Math.max(0, activeLink.offsetLeft - (nav.clientWidth - activeLink.offsetWidth) / 2);
+        }
+      }, 40);
+    }
   }
 
   var dlg = document.createElement('dialog');

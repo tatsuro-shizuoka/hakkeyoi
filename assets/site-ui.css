@@ -57,6 +57,39 @@ details[open] > summary ~ * {
   }
 }
 
+/* Topbar Search + Tickets alignment wrapper */
+.hk-top-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+.hk-top-actions .nav-cta,
+.hk-top-actions .tickets,
+.hk-top-actions .tickets-pill,
+.hk-top-actions .btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: #c9a227;
+  color: #171310;
+  font-family: "Archivo", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.hk-top-actions .nav-cta:hover,
+.hk-top-actions .tickets:hover,
+.hk-top-actions .tickets-pill:hover,
+.hk-top-actions .btn-gold:hover {
+  background: #dbb63a;
+  color: #171310;
+}
+
 /* Header Search Trigger Pill */
 .hk-search-btn {
   display: inline-flex;
@@ -64,7 +97,7 @@ details[open] > summary ~ * {
   gap: 7px;
   min-height: 36px;
   padding: 6px 13px;
-  margin-left: 6px;
+  margin-left: 4px;
   border-radius: 999px;
   border: 1px solid rgba(236, 229, 216, 0.22);
   background: rgba(23, 19, 16, 0.85);
@@ -474,10 +507,182 @@ details[open] > summary ~ * {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Unified mobile sticky header (Row 1: brand + Search/Tickets, Row 2: 1-line horizontal scroll nav) & single-line metabar */
+@media (max-width: 860px) {
+  header.site-head {
+    height: auto !important;
+  }
+  header.site .hrow,
+  header.site .nav,
+  header.site .navwrap,
+  header.site-head > .wrap,
+  header.masthead .masthead-in,
+  header.site-nav .nav-inner {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 6px 10px !important;
+    padding: 8px 16px 4px !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  header .logo,
+  header .wordmark {
+    order: 1 !important;
+    font-size: 17px !important;
+    letter-spacing: 0.05em !important;
+    gap: 7px !important;
+    line-height: 1.05 !important;
+    min-height: 0 !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+  header .wordmark .disc {
+    width: 11px !important;
+    height: 11px !important;
+  }
+  header .logo small,
+  header .wordmark small,
+  header .wordmark .jp {
+    display: none !important;
+  }
+  header .nav-top {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    padding: 8px 0 4px !important;
+    gap: 8px !important;
+    min-height: 0 !important;
+  }
+  .hk-top-actions {
+    order: 2 !important;
+    margin-left: auto !important;
+    gap: 6px !important;
+    flex: none !important;
+  }
+  .hk-search-btn {
+    min-height: 32px !important;
+    padding: 4px 10px !important;
+    margin-left: 0 !important;
+    font-size: 11.5px !important;
+    gap: 5px !important;
+  }
+  .hk-top-actions .nav-cta,
+  .hk-top-actions .tickets,
+  .hk-top-actions .tickets-pill,
+  .hk-top-actions .btn-gold {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 32px !important;
+    padding: 4px 11px !important;
+    margin-left: 0 !important;
+    font-size: 11.5px !important;
+    border-radius: 999px !important;
+    background: #c9a227 !important;
+    color: #171310 !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+  }
+  header nav.main,
+  header nav.sections,
+  header nav.nav-links {
+    order: 3 !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scrollbar-width: none !important;
+    -webkit-overflow-scrolling: touch !important;
+    white-space: nowrap !important;
+    gap: 2px !important;
+    padding: 2px 0 4px !important;
+    border-top: 1px solid rgba(236, 229, 216, 0.08) !important;
+  }
+  header nav.main::-webkit-scrollbar,
+  header nav.sections::-webkit-scrollbar,
+  header nav.nav-links::-webkit-scrollbar {
+    display: none !important;
+  }
+  header.site-head nav.main ul {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 2px !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  header nav.main a,
+  header nav.sections a,
+  header nav.nav-links a {
+    flex: none !important;
+    padding: 7px 10px !important;
+    min-height: 34px !important;
+    font-size: 12.5px !important;
+    white-space: nowrap !important;
+  }
+  .mobile-nav {
+    display: none !important;
+  }
+  .metabar .wrap,
+  .metabar .metabar-in,
+  .meta-bar .wrap {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    white-space: nowrap !important;
+    scrollbar-width: none !important;
+    -webkit-overflow-scrolling: touch !important;
+    gap: 8px 12px !important;
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+    font-size: 10.5px !important;
+  }
+  .metabar .wrap::-webkit-scrollbar,
+  .metabar .metabar-in::-webkit-scrollbar,
+  .meta-bar .wrap::-webkit-scrollbar {
+    display: none !important;
+  }
+}
+
 @media (max-width: 660px) {
   .shop-strip,
   .shop-strip-3,
   .pick-grid {
-    grid-template-columns: 1fr;
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 84%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .shop-strip::-webkit-scrollbar,
+  .shop-strip-3::-webkit-scrollbar,
+  .pick-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .shop-strip > *,
+  .shop-strip-3 > *,
+  .pick-grid > * {
+    scroll-snap-align: start;
+  }
+  .rec-table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .rec-table th,
+  .rec-table td {
+    white-space: normal !important;
+    padding: 10px 6px !important;
+    font-size: 13.5px !important;
   }
 }
