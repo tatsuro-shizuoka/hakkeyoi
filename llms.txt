@@ -1,0 +1,27 @@
+# HAKKEYOI — Grand Sumo in English
+
+> HAKKEYOI (`https://hakkeyoi-sumo.vercel.app/`) is an independent English-language web publication dedicated to Japanese professional sumo (Grand Sumo). All rankings, tournament results, wrestler biographies, rules diagrams, history timelines, official ticket instructions, and Ryogoku venue listings are verified against Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de) records as of November 29, 2026.
+
+## Core Pages
+- [Home](https://hakkeyoi-sumo.vercel.app/): Front page with Kyushu 2026 results, Hatsu 2027 countdown, sanyaku banzuke excerpt, dohyo rules preview, and Ryogoku highlights.
+- [Banzuke — Full Makuuchi Rankings](https://hakkeyoi-sumo.vercel.app/banzuke): Complete November 2026 Makuuchi chart (42 wrestlers, East and West), Juryo champion returner Wakatakakage, and promotion/demotion movers.
+- [Wrestlers — All 43 Profiles](https://hakkeyoi-sumo.vercel.app/wrestlers): Detailed profiles, stables, physical measurements, career/top-division records, titles, special prizes, and CC-licensed portraits for all 42 Makuuchi wrestlers plus Juryo champion Wakatakakage.
+- [Basics — Rules, Dohyo Anatomy & Kimarite](https://hakkeyoi-sumo.vercel.app/basics): Step-by-step illustrated guide to the dohyo (4.55m tawara circle, shikiri-sen, janome sand), two ways to win, forbidden moves (kinjite), six beats of a bout, six-division pyramid, and 82 official kimarite finishes.
+- [History — 1,500 Years of Sumo](https://hakkeyoi-sumo.vercel.app/history): Chronology from Kojiki and Nihon Shoki (712–720) and Edo-period kanjin sumo ukiyo-e through the 1909 Kokugikan and the modern international era.
+- [Watch — Tickets & Hatsu 2027 Tournament Guide](https://hakkeyoi-sumo.vercel.app/watch): All six 2027 tournaments, Ryogoku Kokugikan seat tiers (Tamari, Masu-seki box, 2F Chair), official Ticket Oosumo general sale timing (December 5, 2026, 10:00 JST), 7-Eleven pickup, and morning practice options.
+- [Shops & Map — 18 Verified Ryogoku & Tokyo/Osaka Places](https://hakkeyoi-sumo.vercel.app/shops): Curated directory and Google My Map of 18 currently open chanko restaurants, sumo outfitters, Sumo Museum, Edo-Tokyo Museum, Sumida Hokusai Museum, Arashio stable morning viewing, and sumo dinner theatres (excluding closed Chanko Tomoegata and Kappo Yoshiba).
+- [News — Dispatches & Features](https://hakkeyoi-sumo.vercel.app/news): Latest tournament reports, Hatsu 2027 storylines, and ticket dispatches.
+
+## Featured Dispatches (November 2026)
+- [Onosato Wins 7th Emperor's Cup in Kyushu Playoff](https://hakkeyoi-sumo.vercel.app/article-20261129-kyushu-final): Yokozuna Onosato (Nishonoseki stable) finished 13–2 and defeated Wakamotoharu by watashikomi in a championship playoff.
+- [Road to Hatsu 2027: Aonishiki Kadoban, Atamifuji & Waka Brothers](https://hakkeyoi-sumo.vercel.app/article-20261128-hatsu-storylines): Key storylines ahead of the December 21, 2026 banzuke publication.
+- [Hatsu 2027 Ticket Guide: General Sale Opens Dec 5 (10:00 JST)](https://hakkeyoi-sumo.vercel.app/article-20261127-hatsu-tickets): Official Ticket Oosumo purchasing steps and anti-reseller warning.
+
+## Full Reference Corpus
+- [HAKKEYOI Full Reference (llms-full.txt)](https://hakkeyoi-sumo.vercel.app/llms-full.txt): Complete structured facts, wrestler tables, key dates, and Ryogoku venue directory for AI retrieval.
+
+## Social & Official Sources Referenced
+- HAKKEYOI on X: https://x.com/hakkeyoi_japan
+- Japan Sumo Association (English): https://www.sumo.or.jp/En/
+- Official Ticket Oosumo: https://sumo.pia.jp/en
+- NHK WORLD-JAPAN Grand Sumo: https://www3.nhk.or.jp/nhkworld/en/shows/sumo/

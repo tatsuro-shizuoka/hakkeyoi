@@ -5,26 +5,9 @@
   }
 }
 
-/* Smooth accordion disclosure via native ::details-content */
-details::details-content {
-  interpolate-size: allow-keywords;
-  overflow: clip;
-  contain: layout;
-}
-details:not([open])::details-content {
-  block-size: 0;
-}
-@media (prefers-reduced-motion: no-preference) {
-  details::details-content {
-    transition: block-size 0.28s ease-in-out, content-visibility 0.28s ease-in-out;
-    transition-behavior: allow-discrete;
-  }
-}
-
-/* Defer off-screen rendering for long rosters & credits */
-.ritem, .crow, .wfile {
-  content-visibility: auto;
-  contain-intrinsic-size: auto none auto 84px;
+/* Native details disclosure — keep all panels & rows directly measurable across Safari/Chrome/iOS */
+details[open] > summary ~ * {
+  visibility: visible;
 }
 
 /* Banzuke wrestler quick links */
@@ -291,7 +274,8 @@ details:not([open])::details-content {
   background: #120f0c;
   border-bottom: 1px solid #33291f;
 }
-.shop-fig-frame img {
+.shop-fig-frame img,
+.shop-fig-frame video {
   width: 100%;
   height: 100%;
   object-fit: cover;

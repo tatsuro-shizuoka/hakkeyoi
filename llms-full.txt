@@ -1,0 +1,82 @@
+# HAKKEYOI — Complete English Grand Sumo Reference
+
+Canonical domain: https://hakkeyoi-sumo.vercel.app/
+Edition date: 2026-11-29
+Official data sources: Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de)
+
+## 1. Latest Tournament Results (Kyushu Basho, Nov 8–22, 2026, Fukuoka)
+- Champion (Yusho): Yokozuna Onosato (Nishonoseki stable) — 13–2, winning his 7th Emperor's Cup by defeating East Maegashira 7 Wakamotoharu (13–2) in a championship playoff (kettei-sen) via watashikomi.
+- Runner-up / Playoff: East Maegashira 7 Wakamotoharu (Arashio stable, 13–2, Fighting/Technique honours).
+- Yokozuna West Hoshoryu (Tatsunami stable): 9–6 (first full 15-day tournament since March 2026).
+- Ozeki East Aonishiki (Ajigawa stable, Ukraine): 7–8 (enters Hatsu Basho 2027 as kadoban — needs 8 wins to keep Ozeki).
+- Ozeki East Kirishima (Otowayama stable): 10–5 (65 wins across calendar year 2026, most in Grand Sumo).
+- Ozeki West Kotozakura (Sadogatake stable): 8–7.
+- Sekiwake West Atamifuji (Isegahama stable): 11–4 (Outstanding Performance Prize / Shukun-sho).
+- Juryo Champion: Wakatakakage (Arashio stable, 14–1) — returning to Makuuchi for Hatsu 2027.
+
+## 2. Next Tournament: Hatsu Basho 2027 (Tokyo)
+- Dates: January 10–24, 2027 (15 days)
+- Venue: Ryogoku Kokugikan, 1-3-28 Yokoami, Sumida City, Tokyo 130-0015
+- Hatsu 2027 Banzuke publication: December 21, 2026
+- Official General Ticket Sale: December 5, 2026 at 10:00 JST via Ticket Oosumo (https://sumo.pia.jp/en). HAKKEYOI links strictly to official ticket sales and warns against unofficial resellers.
+
+## 3. All 42 Makuuchi Wrestlers (Nov 2026 Banzuke) + Juryo Champion
+| # | Ring Name | Kanji | Rank & Stable | Kyushu 2026 | Born | Hometown | Build | Debut | Career | Makuuchi | Titles | Prizes | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 01 | Onosato | 大の里 | Yokozuna · East — Nishonoseki stable | 13–2 ★ | 7 Jun 2000 · age 26 | Tsubata, Ishikawa, Japan | 190 cm · 188 kg | May 2023 · makuuchi Jan 2024 | 214–74 · 26 abs. | 180–64 · 26 abs. | 7 — all in makuuchi | 8 — Outstanding Performance 2 · Fighting Spirit 3 · Technique 3 | - |
+| 02 | Hoshoryu | 豊昇龍 | Yokozuna · West — Tatsunami stable | 9–6 | 22 May 1999 · age 27 | Ulaanbaatar, Mongolia | 188 cm · 148 kg | Nov 2017 | 410–241 · 49 abs. | 328–193 · 49 abs. | 2 makuuchi · 1 lower (Jonidan) | 3 — Fighting Spirit 1 · Technique 2 | - |
+| 03 | Aonishiki | 安青錦 | Ozeki · East — Ajigawa stable | 7–8 · Kadoban | 23 Mar 2004 · age 22 | Vinnytsia, Ukraine | 182 cm · 142 kg | Jul 2023 | 165–57 · 15 abs. | 105–45 · 15 abs. | 3 makuuchi · 2 lower (Jonokuchi, Jonidan) | 7 — Outstanding Performance 1 · Fighting Spirit 2 · Technique 4 | - |
+| 04 | Kirishima | 霧島 | Ozeki · East — Otowayama stable | 10–5 | 24 Apr 1996 · age 30 | Ulaanbaatar, Mongolia | 186 cm · 150 kg | Mar 2015 | 498–321 · 25 abs. | 359–244 · 12 abs. | 3 makuuchi · 2 lower (Sandanme, Makushita) | 9 — Outstanding Performance 1 · Fighting Spirit 4 · Technique 4 | - |
+| 05 | Kotozakura | 琴櫻 | Ozeki · West — Sadogatake stable | 8–7 | 19 Nov 1997 · age 29 | Matsudo, Chiba, Japan | 189 cm · 177 kg | Nov 2015 | 467–322 · 18 abs. | 333–234 · 18 abs. | 1 makuuchi (Nov 2024) · 1 lower (Jonokuchi) | 6 — Fighting Spirit 5 · Technique 1 | - |
+| 06 | Fujinokawa | 藤ノ川 | Sekiwake · East — Isenoumi stable | 7–8 | 22 Feb 2005 · age 21 | Kyoto, Japan | 177 cm · 125 kg | Jan 2023 | 161–101 · 3 abs. | 76–59 | 0 makuuchi · 1 lower (Sandanme) | 4 — Outstanding Performance 1 · Fighting Spirit 2 · Technique 1 | 4 kinboshi vs yokozuna |
+| 07 | Atamifuji | 熱海富士 | Sekiwake · West — Isegahama stable | 11–4 | 3 Sep 2002 · age 24 | Atami, Shizuoka, Japan | 185 cm · 198 kg | Nov 2020 | 281–199 · 4 abs. | 173–142 | 0 makuuchi · 3 lower (Juryo, Jonidan, Jonokuchi) | 5 — Outstanding Performance 1 · Fighting Spirit 4 | - |
+| 08 | Churanoumi | 美ノ海 | Komusubi · East — Kise stable | 4–11 | 6 May 1993 · age 33 | Uruma, Okinawa, Japan | 176 cm · 157 kg | Mar 2016 | 397–379 · 1 abs. | 143–142 | 0 makuuchi · 3 lower (Sandanme, Makushita, Jonidan) | 2 — Fighting Spirit 2 | - |
+| 09 | Yoshinofuji | 義ノ富士 | Komusubi · West — Isegahama stable | 7–8 | 25 Jun 2001 · age 25 | Uto, Kumamoto, Japan | 185 cm · 162 kg | May 2024 | 127–73 | 76–59 | 0 makuuchi · 2 lower (both Juryo) | 5 — Outstanding Performance 1 · Fighting Spirit 2 · Technique 2 | - |
+| 10 | Asanoyama | 朝乃山 | Maegashira 1 · East — Takasago stable | 10–5 | 1 Mar 1994 · age 32 | Toyama City, Toyama, Japan | 188 cm · 172 kg | Mar 2016 | 449–224 · 159 abs. | 297–187 · 101 abs. | 1 makuuchi (May 2019) · 4 lower (Juryo, Makushita, Sandanme ×2) | 6 — Outstanding Performance 2 · Fighting Spirit 3 · Technique 1 | - |
+| 11 | Fujiryoga | 藤凌駕 | Maegashira 1 · West — Fujishima stable | 9–6 | 27 Feb 2003 · age 23 | Aichi, Japan | 180 cm · 184 kg | Mar 2025 | 88–45 | 44–31 | 0 makuuchi · 1 lower (Juryo) | None yet | 1 kinboshi vs yokozuna |
+| 12 | Ura | 宇良 | Maegashira 2 · East — Kise stable | 6–9 | 22 Jun 1992 · age 34 | Neyagawa, Osaka, Japan | 173 cm · 138 kg | Mar 2015 | 437–334 · 96 abs. | 265–276 · 29 abs. | 0 makuuchi · 5 lower (Juryo, Sandanme ×2, Jonidan, Jonokuchi) | 1 — Technique 1 | - |
+| 13 | Fujiseiun | 藤青雲 | Maegashira 2 · West — Fujishima stable | 7–8 | 5 Dec 1997 · age 28 | Asaka, Saitama, Japan | 185 cm · 149 kg | Mar 2021 | 209–135 · 29 abs. | 40–35 | 0 makuuchi · 4 lower (Makushita, Sandanme ×2, Jonokuchi) | 1 — Fighting Spirit 1 | - |
+| 14 | Takayasu | 高安 | Maegashira 3 · East — Tagonoura stable | 3–12 | 28 Feb 1990 · age 36 | Tsuchiura, Ibaraki, Japan | 188 cm · 173 kg | Mar 2005 | 840–649 · 167 abs. | 680–533 · 167 abs. | 0 makuuchi · 1 lower (Makushita) | 14 — Outstanding Performance 4 · Fighting Spirit 7 · Technique 3 | - |
+| 15 | Hakunofuji | 伯乃富士 | Maegashira 3 · West — Isegahama stable | 5–10 | 22 Aug 2003 · age 23 | Kurayoshi, Tottori, Japan | 181 cm · 162 kg | Jan 2023 | 179–125 · 40 abs. | 100–89 · 21 abs. | 0 makuuchi · 1 lower (Makushita) | 4 — Outstanding Performance 1 · Fighting Spirit 2 · Technique 1 | 6 kinboshi vs yokozuna |
+| 16 | Takerufuji | 尊富士 | Maegashira 4 · East — Isegahama stable | 5–10 | 9 Apr 1999 · age 27 | Goshogawara, Aomori, Japan | 186 cm · 149 kg | Sep 2022 | 183–92 · 44 abs. | 77–56 · 32 abs. | 1 makuuchi · 4 lower (Juryo ×2, Jonidan, Jonokuchi) | 3 — Outstanding Performance 1 · Fighting Spirit 1 · Technique 1 | - |
+| 17 | Daieisho | 大栄翔 | Maegashira 4 · West — Oitekaze stable | 5–10 | 10 Nov 1993 · age 33 | Asaka, Saitama, Japan | 182 cm · 163 kg | Jan 2012 | 651–540 · 17 abs. | 500–443 · 17 abs. | 1 makuuchi (Jan 2021) · 3 lower (Juryo, Sandanme, Jonokuchi) | 7 — Outstanding Performance 5 · Technique 2 | - |
+| 18 | Hiradoumi | 平戸海 | Maegashira 5 · East — Sakaigawa stable | 4–11 | 20 Apr 2000 · age 26 | Hirado, Nagasaki, Japan | 178 cm · 142 kg | Mar 2016 | 358–323 · 8 abs. | 190–200 | None yet | 1 — Technique 1 | - |
+| 19 | Gonoyama | 豪ノ山 | Maegashira 5 · West — Takekuma stable | 8–7 | 7 Apr 1998 · age 28 | Neyagawa, Osaka, Japan | 178 cm · 163 kg | Mar 2021 | 250–209 · 2 abs. | 154–161 | 0 makuuchi · 2 lower (Juryo, Makushita) | 1 — Fighting Spirit 1 | - |
+| 20 | Kotoshoho | 琴勝峰 | Maegashira 6 · East — Sadogatake stable | 8–7 | 26 Aug 1999 · age 27 | Kashiwa, Chiba, Japan | 189 cm · 170 kg | Nov 2017 | 363–320 · 24 abs. | 227–244 · 24 abs. | 1 makuuchi · 3 lower (all Juryo) | 4 — Outstanding Performance 1 · Fighting Spirit 3 | - |
+| 21 | Kotoeiho | 琴栄峰 | Maegashira 6 · West — Sadogatake stable | 7–2–6 | 8 Jul 2003 · age 23 | Kashiwa, Chiba, Japan | 184 cm · 140 kg | Jan 2022 | 180–120 · 7 abs. | 48–36 · 6 abs. | 0 makuuchi · 2 lower (Jonidan, Jonokuchi) | 1 — Fighting Spirit 1 | - |
+| 22 | Wakamotoharu | 若元春 | Maegashira 7 · East — Arashio stable | 13–2 · Playoff | 5 Oct 1993 · age 33 | Fukushima City, Fukushima, Japan | 186 cm · 149 kg | Nov 2011 | 519–412 · 28 abs. | 247–200 · 3 abs. | 0 makuuchi · 3 lower (Makushita ×2, Jonokuchi) | 3 — Outstanding Performance 1 · Technique 2 | - |
+| 23 | Kinbozan | 金峰山 | Maegashira 7 · West — Kise stable | 11–4 | 24 Jun 1997 · age 29 | Almaty, Kazakhstan | 194 cm · 181 kg | Sep 2021 | 233–190 · 2 abs. | 162–166 · 2 abs. | 0 makuuchi · 3 lower (Juryo, Makushita, Sandanme) | 3 — Fighting Spirit 3 | - |
+| 24 | Roga | 狼雅 | Maegashira 8 · East — Futagoyama stable | 10–5 | 2 Mar 1999 · age 27 | Russia | 185 cm · 159 kg | Sep 2018 | 288–229 · 12 abs. | 120–123 · 12 abs. | 0 makuuchi · 2 lower (Jonidan, Jonokuchi) | None yet | - |
+| 25 | Nishikifuji | 錦富士 | Maegashira 8 · West — Isegahama stable | 8–7 | 22 Jul 1996 · age 30 | Towada, Aomori, Japan | 184 cm · 155 kg | Sep 2016 | 368–320 · 28 abs. | 158–171 · 16 abs. | 0 makuuchi · 4 lower (Juryo, Makushita, Jonidan, Jonokuchi) | 1 — Fighting Spirit 1 | - |
+| 26 | Oshoma | 欧勝馬 | Maegashira 9 · East — Naruto stable | 7–8 | 9 Apr 1997 · age 29 | Töv Province, Mongolia | 190 cm · 162 kg | Sep 2021 | 220–206 · 7 abs. | 115–125 | 0 makuuchi · 2 lower (Juryo, Makushita) | 1 — Fighting Spirit 1 | - |
+| 27 | Asakoryu | 朝紅龍 | Maegashira 9 · West — Takasago stable | 1–10–4 | 24 Sep 1998 · age 28 | Shijonawate, Osaka, Japan | 178 cm · 122 kg | May 2021 | 209–174 · 15 abs. | 82–86 · 12 abs. | 0 makuuchi · 1 lower (Sandanme) | None yet | - |
+| 28 | Shishi | 獅司 | Maegashira 10 · East — Ikazuchi stable | 0–11–4 | 16 Jan 1997 · age 29 | Zaporizhzhia, Ukraine | 193 cm · 182 kg | Jan 2020 | 238–197 · 6 abs. | 79–97 · 4 abs. | 0 makuuchi · 1 lower (Juryo) | None yet | - |
+| 29 | Oho | 王鵬 | Maegashira 10 · West — Otake stable | 9–6 | 14 Feb 2000 · age 26 | Koto City, Tokyo, Japan | 192 cm · 185 kg | Jan 2018 | 343–301 | 213–222 | 0 makuuchi · 1 lower (Jonokuchi) | 1 — Technique 1 | - |
+| 30 | Takanosho | 隆の勝 | Maegashira 11 · East — Minatogawa stable | 10–5 | 14 Nov 1994 · age 32 | Kashiwa, Chiba, Japan | 184 cm · 176 kg | Mar 2010 | 586–509 · 23 abs. | 327–319 · 14 abs. | None yet | 6 — Outstanding Performance 1 · Fighting Spirit 5 | - |
+| 31 | Asahakuryu | 朝白龍 | Maegashira 11 · West — Takasago stable | 11–4 | 8 Jan 1999 · age 27 | Ulaanbaatar, Mongolia | 185 cm · 157 kg | Nov 2022 | 145–80 | 49–41 | 0 makuuchi · 3 lower (Juryo, Makushita, Jonokuchi) | None yet | - |
+| 32 | Ichiyamamoto | 一山本 | Maegashira 12 · East — Hanaregoma stable | 9–6 | 1 Oct 1993 · age 33 | Iwanai, Hokkaido, Japan | 190 cm · 160 kg | Jan 2017 | 363–319 · 28 abs. | 206–238 · 6 abs. | 0 makuuchi · 3 lower (Juryo ×2, Jonokuchi) | 2 — Fighting Spirit 2 | - |
+| 33 | Abi | 阿炎 | Maegashira 12 · West — Shikoroyama stable | 6–9 | 4 May 1994 · age 32 | Koshigaya, Saitama, Japan | 186 cm · 167 kg | May 2013 | 531–420 · 65 abs. | 347–315 · 43 abs. | 1 makuuchi (Nov 2022) · 7 lower | 6 — Outstanding Performance 2 · Fighting Spirit 4 | - |
+| 34 | Toshinofuji | 寿之富士 | Maegashira 13 · East — Isegahama stable | 8–7 | 24 Aug 2000 · age 26 | Ulaanbaatar, Mongolia | 195 cm · 156 kg | Jan 2024 · makuuchi Sep 2026 | 101–51 | 17–13 | 0 makuuchi · 1 lower (Jonidan) | None yet | - |
+| 35 | Asasuiryu | 朝翠龍 | Maegashira 13 · West — Takasago stable | 4–11 | 9 Aug 2000 · age 26 | Shijonawate, Osaka, Japan | 175 cm · 120 kg | Jul 2024 · makuuchi Sep 2026 | 100–69 | 12–18 | None yet | None yet | - |
+| 36 | Tokihayate | 時疾風 | Maegashira 14 · East — Tokitsukaze stable | 5–10 | 25 Aug 1996 · age 30 | Kurihara, Miyagi, Japan | 179 cm · 135 kg | Mar 2019 | 262–218 · 3 abs. | 89–106 | 0 makuuchi · 2 lower (Jonidan, Makushita) | None yet | - |
+| 37 | Dewanoryu | 出羽ノ龍 | Maegashira 14 · West — Dewanoumi stable | 8–7 | 7 Mar 2001 · age 25 | Ulaanbaatar, Mongolia | 181 cm · 154 kg | Sep 2019 · makuuchi Nov 2026 | 197–128 · 10 abs. | 8–7 | 0 makuuchi · 2 lower (Juryo, Jonidan) | None yet | - |
+| 38 | Tamawashi | 玉鷲 | Maegashira 15 · East — Kataonami stable | 10–5 | 16 Nov 1984 · age 42 | Ulaanbaatar, Mongolia | 189 cm · 178 kg | Jan 2004 | 926–913 · 2 abs. | 724–789 · 2 abs. | 2 makuuchi · 2 lower (Juryo, Makushita) | 6 — Outstanding Performance 3 · Fighting Spirit 2 · Technique 1 | - |
+| 39 | Kitanowaka | 北の若 | Maegashira 15 · West — Hakkaku stable | 9–6 | 12 Nov 2000 · age 26 | Sakata, Yamagata, Japan | 191 cm · 159 kg | Mar 2019 | 279–224 · 28 abs. | 27–42 · 6 abs. | 0 makuuchi · 1 lower (Juryo) | None yet | - |
+| 40 | Arashifuji | 嵐富士 | Maegashira 16 · East — Isegahama stable | 7–8 | 12 Oct 2004 · age 22 | Umi, Fukuoka, Japan | 172 cm · 123 kg | Mar 2024 · makuuchi Nov 2026 | 85–57 · 1 abs. | 7–8 | None yet | None yet | - |
+| 41 | Kyokukaiyu | 旭海雄 | Maegashira 16 · West — Oshima stable | 8–7 | 4 Apr 2000 · age 26 | Bayankhongor, Mongolia | 183 cm · 165 kg | Sep 2023 · makuuchi Nov 2026 | 115–67 | 8–7 | 0 makuuchi · 1 lower (Sandanme) | None yet | - |
+| 42 | Daiseizan | 大青山 | Maegashira 17 · East — Arashio stable | 3–12 | 22 May 2000 · age 26 | Inner Mongolia, China | 191 cm · 171 kg | Nov 2021 · makuuchi Jul 2026 | 172–129 · 14 abs. | 9–21 | 0 makuuchi · 1 lower (Makushita) | None yet | - |
+| 43 | Wakatakakage | 若隆景 | Juryo Champion · Returns Jan 2027 — Arashio stable | 14–1 ★ | - | Fukushima, Japan | Small for the top ranks — leverage and speed | — | - | - | - | - | - |
+
+## 4. Essential Sumo Rules & Glossary (/basics)
+- Dohyo: Raised square clay platform (6.7 m × 6.7 m, approx. 50 cm high) holding a 4.55 m diameter ring of rice-straw bales (tawara).
+- Shikiri-sen: Two parallel white starting lines (90 cm apart) inside the center of the ring; both fists must touch the clay behind them before the tachi-ai charge.
+- Two ways to lose: (1) Touch or step outside the straw-bale circle (tawara); (2) Touch the clay with any part of the body other than the soles of the feet.
+- Six divisions: Jonokuchi, Jonidan, Sandanme, Makushita, Juryo (salaried sekitori), Makuuchi (top division, 42 wrestlers).
+- Common Kimarite (winning techniques): Yorikiri (frontal force-out), Oshidashi (push-out), Hatakikomi (slap-down), Uwatenage (overarm belt throw), Shitatenage (underarm belt throw), Okuridashi (rear push-out).
+- Kinjite (forbidden moves): Closed-fist punching, hair-pulling (especially the mage topknot), eye-gouging, throat gripping, groin kicks — instant disqualification.
+
+## 5. Verified Sumo Places in Ryogoku, Asakusa, Ginza & Osaka (/shops)
+- Chanko Restaurants (4): 01 Chanko Kirishima (2-13-7 Ryogoku, https://c-kirishima.com/), 02 Chanko Kawasaki (2-13-1 Ryogoku), 03 Sumo Chaya Terao (2-16-5 Ryogoku, http://www.sumouchaya-terao.jp/), 04 Chanko Ohuchi (2-9-6 Ryogoku).
+- Goods & Outfitters (5): 05 Kokugikan Official Shop / Sumo Meihinkan (https://sumall.sumo.or.jp/en), 06 Ryogoku Takahashi (4-31-15 Ryogoku, https://edo-sumo.d.dooo.jp/), 07 Lion-do King-Size Clothing (4-30-10 Ryogoku, https://www.liondo.co.jp/), 08 Sumida Noren (1-3-20 Yokoami, https://www.jrtk.jp/edonoren/), 09 Sumida Hokusai Museum Shop (2-7-2 Kamezawa, https://hokusai-museum.jp/?lang=en).
+- Museums & Experiences (9): 10 Sumo Museum (free outside tournament days, https://www.sumo.or.jp/EnSumoMuseum/), 11 Edo-Tokyo Museum (reopened Mar 2026, https://www.edo-tokyo-museum.or.jp/en/), 12 Ryogoku Edo Noren (https://www.jrtk.jp/edonoren/), 13 JR Ryogoku Station West Exit Yokozuna Portraits, 14 Arashio-beya Morning Practice Window (7:30-9:00 on practice days, http://arashio.net/tour_e.html), 15 Asakusa Sumo Club & 16 ANNEX (https://asakusa-sumo.com/), 17 Hirakuza Ginza Tokyo & 18 Hirakuza Osaka (https://hirakuza.net/).
+- Closed venues explicitly excluded from recommendations: Chanko Tomoegata (closed May 2025) and Kappo Yoshiba (closed May 2024).
