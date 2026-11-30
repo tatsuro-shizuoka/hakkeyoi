@@ -10,6 +10,7 @@
 - [History — 1,500 Years of Sumo](https://hakkeyoi-sumo.vercel.app/history): Chronology from Kojiki and Nihon Shoki (712–720) and Edo-period kanjin sumo ukiyo-e through the 1909 Kokugikan and the modern international era.
 - [Watch — Tickets & Hatsu 2027 Tournament Guide](https://hakkeyoi-sumo.vercel.app/watch): All six 2027 tournaments, Ryogoku Kokugikan seat tiers (Tamari, Masu-seki box, 2F Chair), official Ticket Oosumo general sale timing (December 5, 2026, 10:00 JST), 7-Eleven pickup, and morning practice options.
 - [Shops & Map — 18 Verified Ryogoku & Tokyo/Osaka Places](https://hakkeyoi-sumo.vercel.app/shops): Curated directory and Google My Map of 18 currently open chanko restaurants, sumo outfitters, Sumo Museum, Edo-Tokyo Museum, Sumida Hokusai Museum, Arashio stable morning viewing, and sumo dinner theatres (excluding closed Chanko Tomoegata and Kappo Yoshiba).
+- [Podcast — HAKKEYOI: The Grand Sumo Briefing](https://hakkeyoi-sumo.vercel.app/podcast): English audio briefing on sumo news, rankings and wrestler stories, with an RSS feed for podcast apps.
 - [News — Dispatches & Features](https://hakkeyoi-sumo.vercel.app/news): Latest tournament reports, Hatsu 2027 storylines, and ticket dispatches.
 
 ## Featured Dispatches (November 2026)
