@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<meta name="description" content="HAKKEYOI — The Grand Sumo Briefing. Grand sumo, briefed in English. News, rankings, wrestler stories and the road to every tournament — listen on the site or subscribe in your podcast app." />
+<link rel="canonical" href="https://hakkeyoi-sumo.vercel.app/podcast.html" />
+<meta property="og:title" content="HAKKEYOI — The Grand Sumo Briefing (Podcast)" />
+<meta property="og:description" content="Grand sumo, briefed in English. News, rankings, wrestler stories and the road to every tournament." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://hakkeyoi-sumo.vercel.app/podcast.html" />
+<meta property="og:image" content="https://hakkeyoi-sumo.vercel.app/assets/hero-dohyo.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1000" />
+<meta property="og:image:height" content="625" />
+<meta property="og:image:alt" content="Two rikishi locked in a bout on the clay dohyo under the suspended roof of a packed sumo arena (photo: Harman Tatla, Unsplash)" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiMwYzBhMDkiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyMS41IiBmaWxsPSIjMjExYjE2IiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNC41Ii8+PGcgZmlsbD0iI2VjZTVkOCI+PHJlY3QgeD0iMjQuNSIgeT0iMjEiIHdpZHRoPSI0LjYiIGhlaWdodD0iMjIiIHJ4PSIxIi8+PHJlY3QgeD0iMzQuOSIgeT0iMjEiIHdpZHRoPSI0LjYiIGhlaWdodD0iMjIiIHJ4PSIxIi8+PHJlY3QgeD0iMjQuNSIgeT0iMjkuNyIgd2lkdGg9IjE1IiBoZWlnaHQ9IjQuNiIgcng9IjEiLz48L2c+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMi4xIiBmaWxsPSIjZTAzYTFlIi8+PC9zdmc+Cg==">
+<title>Podcast — HAKKEYOI | The Grand Sumo Briefing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Shippori+Mincho:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0c0a09; --bg2:#141110; --panel:#171310; --panel2:#1d1814;
+    --line:rgba(233,220,199,.14); --line2:rgba(233,220,199,.22);
+    --ink:#f2ead9; --ink2:#cfc4ac; --muted:#9a8f78;
+    --verm:#e03a1e; --verm-d:#b92c14; --gold:#c9a227; --gold2:#e6c65a;
+    --clay:#c8a06a;
+    --radius:14px;
+    --hdr:57px;
+    --row-py:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Newsreader",Georgia,serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.9'/%3E%3C/svg%3E")}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .mono{font-family:"IBM Plex Mono",monospace}
+  .arch{font-family:"Archivo",sans-serif}
+  .jp{font-family:"Shippori Mincho",serif}
+
+  /* ---------- header / nav ---------- */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(12,10,9,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .navwrap{max-width:1180px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:14px;min-height:56px}
+  .wordmark{font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:.04em;font-size:19px;text-decoration:none;white-space:nowrap}
+  .wordmark em{font-style:normal;color:var(--verm)}
+  .wordmark .jp{font-size:12px;color:var(--gold);font-weight:700;margin-left:6px;letter-spacing:.18em}
+  nav.main{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{font-family:"Archivo",sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink2);padding:10px 9px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap;border-bottom:2px solid transparent}
+  nav.main a:hover{color:var(--ink)}
+  nav.main a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--verm)}
+  .tickets{flex:none;background:var(--gold);color:#171205;font-family:"Archivo",sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border-radius:999px;padding:10px 16px;min-height:40px;display:inline-flex;align-items:center}
+  .tickets:hover{background:var(--gold2)}
+  @media(max-width:760px){ .wordmark .jp{display:none} .tickets{display:none} }
+
+  .metabar{border-bottom:1px solid var(--line);background:var(--bg2)}
+  .metabar-in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
+  .metabar-in b{color:var(--gold);font-weight:600}
+  .metabar-in .live{color:#ff6a52}
+  .metabar-in .live::before{content:"● ";font-size:9px;vertical-align:2px}
+
+  main{max-width:1180px;margin:0 auto;padding:0 16px 64px}
+
+  /* ---------- hero ---------- */
+  .hero{padding:34px 0 8px;border-bottom:1px solid var(--line)}
+  .hero .kicker{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+  .hero h1{font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(44px,9vw,92px);line-height:.92;letter-spacing:-.03em;margin:0;text-transform:uppercase}
+  .hero h1 .v{color:var(--verm)}
+  .hero h1 .jp{display:block;font-family:"Shippori Mincho",serif;font-weight:700;font-size:clamp(17px,3.4vw,26px);letter-spacing:.34em;color:var(--ink2);text-transform:none;margin-top:14px}
+  .hero .lede{font-size:19px;color:var(--ink2);max-width:640px;margin:16px 0 6px}
+  .hero .lede strong{color:var(--ink)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+  .chip-stat{font-family:"IBM Plex Mono",monospace;font-size:12px;border:1px solid var(--line2);border-radius:999px;padding:7px 13px;color:var(--ink2)}
+  .chip-stat b{color:var(--gold2);font-weight:600}
+
+  /* ---------- featured ---------- */
+  .featured{display:grid;grid-template-columns:1.25fr 1fr;gap:0;border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden;background:var(--panel);text-decoration:none;margin:26px 0 8px}
+  .featured:hover{border-color:rgba(201,162,39,.55)}
+  .featured .art{position:relative;min-height:300px}
+  .featured .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+  .featured .art figcaption{position:absolute;left:0;right:0;bottom:0;font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:#e9dfc8;background:linear-gradient(transparent,rgba(0,0,0,.78));padding:26px 12px 9px}
+  .badge-latest{position:absolute;top:12px;left:12px;background:var(--verm);color:#fff;font-family:"Archivo",sans-serif;font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:7px 12px}
+  .featured .body{padding:26px 26px 22px;display:flex;flex-direction:column}
+  .cat{font-family:"Archivo",sans-serif;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .cat.tournament{color:#ff7a5c}.cat.banzuke{color:var(--gold2)}.cat.guide{color:#8fd0a8}.cat.wrestlers{color:#e8b4d8}.cat.history{color:#a9c6e8}
+.cat.tour{color:#e0a458}
+  .featured h2{font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(26px,3.6vw,38px);line-height:1.04;letter-spacing:-.015em;margin:10px 0 12px}
+  .featured p{color:var(--ink2);font-size:17.5px;margin:0 0 16px}
+  .byline{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:auto}
+  .byline .score{color:var(--gold2)}
+  .readlink{font-family:"Archivo",sans-serif;font-weight:700;font-size:14px;color:var(--ink);margin-top:16px}
+  .readlink span{color:var(--verm)}
+  @media(max-width:820px){ .featured{grid-template-columns:1fr} .featured .art{min-height:230px} .featured .body{padding:20px} }
+
+  /* ---------- filter ---------- */
+  .filterbar{position:sticky;top:var(--hdr);z-index:40;background:rgba(12,10,9,.94);backdrop-filter:blur(8px);padding:14px 0 12px;border-bottom:1px solid var(--line);margin-top:26px}
+  .filterbar .row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .filterbar .row::-webkit-scrollbar{display:none}
+  .fbtn{flex:none;font-family:"Archivo",sans-serif;font-weight:700;font-size:13px;letter-spacing:.04em;border:1px solid var(--line2);background:transparent;color:var(--ink2);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer}
+  .fbtn:hover{color:var(--ink);border-color:var(--gold)}
+  .fbtn[aria-pressed="true"]{background:var(--ink);color:#14100c;border-color:var(--ink)}
+  .fcount{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);margin-top:8px}
+
+  /* ---------- cards ---------- */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+  @media(max-width:820px){ .grid{grid-template-columns:1fr} }
+  .card{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:border-color .15s ease}
+  .card:hover{border-color:rgba(201,162,39,.55)}
+  .card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--panel2)}
+  .card .thumb img.ph{width:100%;height:100%;object-fit:cover}
+  .card .thumb figcaption{position:absolute;left:0;right:0;bottom:0;font-family:"IBM Plex Mono",monospace;font-size:10px;color:#e9dfc8;background:linear-gradient(transparent,rgba(0,0,0,.75));padding:20px 10px 7px}
+  /* typographic covers (self-made, no photo needed) */
+  .cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:16px}
+  .cover .big{font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:-.02em}
+  .cover .foot{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}
+  .cover-banzuke{background:linear-gradient(135deg,#221a10,#141110 60%);color:var(--ink)}
+  .cover-banzuke .big{font-size:clamp(30px,5vw,44px)}
+  .cover-banzuke .big i{font-style:normal;color:var(--gold)}
+  .cover-banzuke table{border-collapse:collapse;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink2);width:100%}
+  .cover-banzuke td{border-top:1px solid var(--line);padding:5px 2px}
+  .cover-banzuke td.r{text-align:right;color:var(--gold2)}
+  .cover-banzuke td.up{color:#ff7a5c;text-align:right;width:52px}
+  .cover-era{background:radial-gradient(120% 130% at 20% 0%,#2a1410,#141110 62%);color:var(--ink)}
+  .cover-era .big{font-size:clamp(28px,4.6vw,40px)}
+  .cover-era .big i{font-style:normal;color:var(--verm)}
+  .cover-era .names{display:flex;gap:8px;flex-wrap:wrap}
+  .cover-era .names span{font-family:"IBM Plex Mono",monospace;font-size:11px;border:1px solid var(--line2);border-radius:999px;padding:5px 10px;color:var(--ink2)}
+  .cover-dohyo{background:linear-gradient(160deg,#1c150e,#100d0a 65%);align-items:center;text-align:center}
+  .cover-dohyo svg{width:min(210px,58%);height:auto;margin-top:2px}
+  .cover-dohyo .big{font-size:clamp(22px,3.6vw,30px);color:var(--ink)}
+  .cover-dohyo .big i{font-style:normal;color:var(--gold)}
+  .card .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-family:"Archivo",sans-serif;font-weight:800;font-size:21px;line-height:1.14;letter-spacing:-.01em;margin:8px 0 9px}
+  .card p{color:var(--ink2);font-size:16px;margin:0 0 14px}
+  .card .byline{margin-top:auto}
+  .hidden-card{display:none !important}
+  .empty{border:1px dashed var(--line2);border-radius:var(--radius);padding:28px;text-align:center;color:var(--muted);font-size:16px;margin-top:22px}
+
+  /* ---------- wire ---------- */
+  .wire{margin-top:48px;border-top:2px solid var(--verm);padding-top:18px}
+  .wire h2,.sect h2{font-family:"Archivo",sans-serif;font-weight:900;font-size:26px;letter-spacing:-.01em;text-transform:uppercase;margin:0 0 6px}
+  .wire h2 span,.sect h2 span{color:var(--verm)}
+  .wire .sub,.sect .sub{color:var(--muted);font-size:15.5px;margin:0 0 16px;max-width:620px}
+  .wire ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .wire li{display:flex;gap:14px;align-items:baseline;padding:var(--row-py) 2px;border-bottom:1px solid var(--line)}
+  .wire time{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--gold);flex:none;width:118px}
+  .wire a{font-family:"Archivo",sans-serif;font-weight:600;font-size:15.5px;text-decoration:none}
+  .wire a:hover{color:var(--gold2);text-decoration:underline}
+  .wire .tag{margin-left:auto;flex:none}
+  @media(max-width:560px){ .wire time{width:86px} .wire .tag{display:none} }
+
+  /* ---------- X thread ---------- */
+  .sect{margin-top:48px}
+  .xgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+  @media(max-width:860px){ .xgrid{grid-template-columns:1fr} }
+  .steps{display:flex;flex-direction:column;gap:12px}
+  .step{display:flex;gap:14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:16px 18px}
+  .step .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--verm);color:#fff;font-family:"Archivo",sans-serif;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:16px}
+  .step h3{font-family:"Archivo",sans-serif;font-size:16.5px;margin:2px 0 5px}
+  .step p{margin:0;color:var(--ink2);font-size:15.5px}
+  .step p a{color:var(--gold2)}
+  .xcard{border:1px solid var(--line2);border-radius:18px;background:#100d0b;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .xhead{display:flex;gap:11px;align-items:center}
+  .xava{width:44px;height:44px;border-radius:50%;background:var(--verm);display:flex;align-items:center;justify-content:center;flex:none}
+  .xava svg{width:26px;height:26px}
+  .xname{font-family:"Archivo",sans-serif;font-weight:800;font-size:15px;line-height:1.2}
+  .xhandle{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
+  .xpost{font-size:16.5px;margin:12px 0 12px;line-height:1.5}
+  .xpost .tag{color:#7db6e8}
+  .ximg{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .ximg img{width:100%;height:210px;object-fit:cover;object-position:50% 30%}
+  .xmeta{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);margin-top:10px;display:flex;gap:16px;flex-wrap:wrap}
+  .xreply{margin:14px 0 0 22px;border-left:2px solid var(--line2);padding:2px 0 2px 16px;position:relative}
+  .xreply::before{content:"↳ REPLY — LINK LIVES HERE";position:absolute;top:-9px;left:12px;background:#100d0b;padding:0 6px;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--gold)}
+  .xreply p{font-size:15.5px;margin:8px 0 6px;color:var(--ink2)}
+  .xreply a{color:#7db6e8;word-break:break-all;font-size:15px}
+  .xactions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:"Archivo",sans-serif;font-weight:800;font-size:14px;text-decoration:none;border-radius:999px;padding:12px 22px;min-height:48px;border:1px solid var(--line2);color:var(--ink);background:transparent;cursor:pointer}
+  .btn.gold{background:var(--gold);border-color:var(--gold);color:#171205}
+  .btn.gold:hover{background:var(--gold2)}
+  .btn.verm{background:var(--verm);border-color:var(--verm);color:#fff}
+  .btn.verm:hover{background:var(--verm-d)}
+  .btn:hover{border-color:var(--gold)}
+
+  /* ---------- countdown ---------- */
+  .count{margin-top:48px;border:1px solid rgba(201,162,39,.45);border-radius:var(--radius);background:linear-gradient(120deg,#1d1708,#141110 55%);padding:24px;display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center}
+  @media(max-width:820px){ .count{grid-template-columns:1fr} }
+  .count h2{font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(24px,4vw,34px);line-height:1.02;margin:0 0 8px;text-transform:uppercase}
+  .count h2 span{color:var(--gold)}
+  .count p{color:var(--ink2);margin:0;font-size:16.5px;max-width:480px}
+  .digits{display:flex;gap:10px;flex-wrap:wrap}
+  .digit{background:#0c0a09;border:1px solid var(--line2);border-radius:10px;padding:12px 6px 9px;min-width:74px;text-align:center;flex:1}
+  .digit b{display:block;font-family:"IBM Plex Mono",monospace;font-size:30px;font-weight:600;color:var(--gold2);line-height:1;font-variant-numeric:tabular-nums}
+  .digit span{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  .count .when{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);margin-top:10px}
+
+  /* ---------- wrestler files (accordion) ---------- */
+  .files-list{border-top:1px solid var(--line2);margin-top:6px}
+  .wf{border-bottom:1px solid var(--line2)}
+  .wf-head{width:100%;display:flex;align-items:center;gap:14px;background:none;border:0;color:var(--ink);text-align:left;padding:12px 6px;min-height:76px;cursor:pointer;font:inherit;border-radius:6px}
+  .wf-head:hover{background:rgba(233,220,199,.03)}
+  .wf-head .ph{flex:none;width:56px;height:56px;border-radius:10px;object-fit:cover;object-position:50% 15%;border:1px solid var(--line2)}
+  .wf-head .who{min-width:0;flex:1}
+  .wf-head .nm{font-family:"Archivo",sans-serif;font-weight:800;font-size:19px;line-height:1.12;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
+  .wf-head .nm .jp{font-family:"Shippori Mincho",serif;font-size:14px;color:var(--gold);letter-spacing:.14em}
+  .wf-head .hook{color:var(--muted);font-size:14.5px;margin-top:3px}
+  .wf-head .rk{flex:none;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.07em;border:1px solid var(--line2);border-radius:999px;padding:7px 12px;color:var(--gold2);text-transform:uppercase;white-space:nowrap}
+  .wf-head .chev{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--ink2);font-family:"Archivo",sans-serif;font-weight:700;font-size:18px;line-height:1;transition:transform .25s ease,color .25s ease,border-color .25s ease}
+  .wf-head[aria-expanded="true"] .chev{transform:rotate(45deg);color:var(--verm);border-color:var(--verm)}
+  .wf-panel{display:none}
+  .wf.open .wf-panel{display:block}
+  .wf-panel-in{display:grid;grid-template-columns:250px 1fr;gap:22px;padding:4px 6px 26px}
+  .wf-panel figure{margin:0}
+  .wf-panel figure img{width:100%;height:330px;object-fit:cover;object-position:50% 16%;border-radius:10px;border:1px solid var(--line)}
+  .wf-panel figcaption{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);margin-top:8px;line-height:1.55}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 16px}
+  .stats>div{background:var(--panel2);padding:11px 13px}
+  .stats dt{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  .stats dd{margin:3px 0 0;font-family:"Archivo",sans-serif;font-weight:700;font-size:15.5px;line-height:1.25}
+  .wf-panel p.bio{color:var(--ink2);font-size:16.5px;margin:0 0 12px;max-width:58ch}
+  .wf-panel p.bio strong{color:var(--ink)}
+  .sig{font-family:"IBM Plex Mono",monospace;font-size:12.5px;line-height:1.9;color:var(--ink2);border-top:1px dashed var(--line2);padding-top:12px}
+  .sig b{color:var(--gold);font-weight:600;letter-spacing:.1em}
+  @media(max-width:700px){
+    .wf-panel-in{grid-template-columns:1fr;gap:14px}
+    .wf-panel figure img{height:240px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .wf-head{gap:11px;padding:12px 2px}
+    .wf-head .nm{font-size:17.5px}
+    .wf-head .rk{display:none}
+  }
+
+  /* ---------- photo band ---------- */
+  .band{margin:48px 0 0;position:relative;border:1px solid var(--line2);border-radius:var(--radius);overflow:hidden}
+  .band img{width:100%;height:340px;object-fit:cover;object-position:50% 42%}
+  .band figcaption{position:absolute;left:0;right:0;bottom:0;padding:46px 20px 15px;background:linear-gradient(transparent,rgba(0,0,0,.84));display:flex;flex-wrap:wrap;gap:5px 18px;align-items:baseline;justify-content:space-between}
+  .band .t{font-family:"Archivo",sans-serif;font-weight:800;font-size:20px;color:#fff}
+  .band .c{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:#d8cdb2}
+  @media(max-width:700px){ .band img{height:230px} .band .t{font-size:17px} }
+  @media(max-width:420px){ .digit{min-width:62px;padding:10px 4px 8px} .digit b{font-size:24px} .digits{gap:7px} }
+
+  /* ---------- footer ---------- */
+  footer.site{border-top:1px solid var(--line);background:var(--bg2);margin-top:64px}
+  .foot-in{max-width:1180px;margin:0 auto;padding:34px 16px 40px}
+  .foot-top{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start}
+  .foot-nav{display:flex;flex-wrap:wrap;gap:4px 16px;max-width:560px}
+  .foot-nav a{font-family:"Archivo",sans-serif;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--ink2);text-decoration:none;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
+  .foot-nav a:hover{color:var(--gold2)}
+  .xlink{display:inline-flex;align-items:center;gap:9px;background:#000;border:1px solid var(--line2);color:#fff;text-decoration:none;border-radius:999px;padding:11px 18px;font-family:"Archivo",sans-serif;font-weight:700;font-size:14px;min-height:48px}
+  .xlink:hover{border-color:var(--gold)}
+  .credits{font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.7;color:var(--muted);margin-top:26px;border-top:1px solid var(--line);padding-top:16px}
+  .credits a{color:var(--ink2)}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://hakkeyoi-sumo.vercel.app/podcast.html#webpage","url":"https://hakkeyoi-sumo.vercel.app/podcast.html","name":"Podcast — HAKKEYOI | The Grand Sumo Briefing","isPartOf":{"@type":"WebSite","url":"https://hakkeyoi-sumo.vercel.app/","name":"HAKKEYOI"},"inLanguage":"en","dateModified":"2026-11-30","description":"HAKKEYOI — The Grand Sumo Briefing. Grand sumo, briefed in English. News, rankings, wrestler stories and the road to every tournament."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HAKKEYOI","item":"https://hakkeyoi-sumo.vercel.app/"},{"@type":"ListItem","position":2,"name":"Podcast","item":"https://hakkeyoi-sumo.vercel.app/podcast.html"}]},{"@type":"PodcastSeries","name":"HAKKEYOI — The Grand Sumo Briefing","url":"https://hakkeyoi-sumo.vercel.app/podcast.html","inLanguage":"en","description":"Grand sumo, briefed in English. News, rankings, wrestler stories and the road to every tournament."},{"@type":"PodcastEpisode","name":"Ep.1 — The Winter Tour, Aonishiki's Foot, and the Road to January","datePublished":"2026-11-30","timeRequired":"PT5M30S","url":"https://hakkeyoi-sumo.vercel.app/podcast.html","partOfSeries":{"@type":"PodcastSeries","name":"HAKKEYOI — The Grand Sumo Briefing"},"associatedMedia":{"@type":"MediaObject","contentUrl":"https://muse.ai/podcasts/media/1299128573294320/38f71fa1-5496-4aa0-be7f-33800cf9e342/ep-49673b19-036a-4b6f-b47b-d4cf9fd7f10a.mp3"}}]}</script>
+
+<style>
+  .ep{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:22px 22px 24px;margin:0 0 22px}
+  .ep h3{font-family:"Archivo",sans-serif;font-weight:800;font-size:24px;line-height:1.15;letter-spacing:-.01em;margin:8px 0 10px}
+  .ep p{color:var(--ink2);font-size:16.5px;margin:0 0 16px;max-width:68ch}
+  .ep .byline{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 14px}
+  .ep .byline b{color:var(--gold);font-weight:600}
+  .ep audio{width:100%;margin:2px 0 4px}
+  .subs{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 8px}
+</style>
+</head>
+<body>
+
+
+<header class="site">
+  <div class="navwrap">
+    <a class="wordmark" href="index.html">HAKKE<em>YOI</em><span class="jp">はっけよい</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="banzuke.html">Banzuke</a>
+      <a href="wrestlers.html">Wrestlers</a>
+      <a href="basics.html">Basics</a>
+      <a href="history.html">History</a>
+      <a href="watch.html">Watch</a>
+      <a href="shops.html">Shops &amp; Map</a>
+      <a href="news.html">News</a> <a href="podcast.html" aria-current="page">Podcast</a>
+    </nav>
+    <a class="tickets" href="watch.html">Tickets</a>
+  </div>
+  <div class="metabar"><div class="metabar-in">
+    <span><b>Section</b>&nbsp; Podcast</span>
+    <span><b>Updated</b>&nbsp; Nov 30, 2026 · JST</span>
+    <span class="live">Winter Jungyo · On Tour</span>
+    <span><b>Next</b>&nbsp; Hatsu Basho · January 2027 · Ryogoku Kokugikan</span>
+  </div></div>
+</header>
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <p class="kicker">The HAKKEYOI Podcast — sumo for your ears</p>
+    <h1>The Grand<br />Sumo <span class="v">Briefing.</span><span class="jp">ポッドキャスト</span></h1>
+    <p class="lede">Grand sumo, briefed in English. News, rankings, wrestler stories and the road to every tournament — one short episode at a time, made to be heard on the train, in the car, or on the way to the Kokugikan.</p>
+    <div class="hero-meta">
+      <span class="chip-stat">Episodes · <b>1</b></span>
+      <span class="chip-stat">Latest · <b>NOV 30, 2026</b></span>
+      <span class="chip-stat">Hosts · <b>TSUBU &amp; REN</b></span>
+      <span class="chip-stat">On X · <b>@hakkeyoi_japan</b></span>
+    </div>
+    <div class="subs">
+      <a class="btn gold" href="https://muse.ai/podcasts/feed/1299128573294320/38f71fa1-5496-4aa0-be7f-33800cf9e342">Subscribe via RSS</a>
+      <a class="btn" href="podcast://muse.ai/podcasts/feed/1299128573294320/38f71fa1-5496-4aa0-be7f-33800cf9e342">Apple Podcasts</a>
+      <a class="btn" href="pktc://subscribe/muse.ai/podcasts/feed/1299128573294320/38f71fa1-5496-4aa0-be7f-33800cf9e342">Pocket Casts</a>
+    </div>
+    <p style="color:var(--muted);font-size:14.5px;margin:6px 0 0">Subscribe once and every new episode lands in your podcast app automatically.</p>
+  </section>
+
+  <!-- EPISODES -->
+  <section aria-label="Episodes">
+    <article class="ep">
+      <p class="kicker" style="margin-bottom:4px">Episode 1</p>
+      <h3>Ep.1 — The Winter Tour, Aonishiki's Foot, and the Road to January</h3>
+      <p class="byline"><span><b>Date</b>&nbsp; Nov 30, 2026</span><span><b>Length</b>&nbsp; About 5:30</span></p>
+      <p>The winter jungyo opens in Amakusa — what a tour day actually looks like, and why it matters. Ozeki Aonishiki misses day one and heads for hospital treatment on the left foot he hurt in May, with a kadoban January waiting. Plus the Yokozuna Deliberation Council's cool words for Hoshoryu, Oike's promotion to juryo, and the three dates that shape the road to the Hatsu Basho: tickets on December 5, the new banzuke on December 21, first day on January 10.</p>
+      <audio controls preload="metadata" src="https://muse.ai/podcasts/media/1299128573294320/38f71fa1-5496-4aa0-be7f-33800cf9e342/ep-49673b19-036a-4b6f-b47b-d4cf9fd7f10a.mp3">Your browser does not support the audio element. <a href="https://muse.ai/podcasts/media/1299128573294320/38f71fa1-5496-4aa0-be7f-33800cf9e342/ep-49673b19-036a-4b6f-b47b-d4cf9fd7f10a.mp3">Listen to Ep.1</a></audio>
+    </article>
+    <p style="color:var(--muted);font-size:15.5px">New episodes follow the sumo calendar — the banzuke, the build-up, and every tournament. Read the stories behind each episode on the <a href="news.html" style="color:var(--gold2)">News page</a>.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div>
+        <a class="wordmark" href="index.html" style="font-size:22px">HAKKE<em>YOI</em><span class="jp">はっけよい</span></a>
+        <p style="color:var(--muted);font-size:15.5px;max-width:380px;margin:10px 0 0">Grand sumo, in English. Rankings, wrestlers, history, tickets and the shops of Ryogoku — updated every basho.</p>
+      </div>
+      <a class="xlink" href="https://x.com/hakkeyoi_japan" target="_blank" rel="noopener" aria-label="HAKKEYOI on X — @hakkeyoi_japan">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2.1h3.4l-7.4 8.5 8.7 11.5h-6.8l-5.3-7-6.1 7H2l7.9-9.1L1.5 2.1h7l4.8 6.4 5.6-6.4zm-1.2 18h1.9L7.4 4H5.4l12.3 16.1z"/></svg>
+        @hakkeyoi_japan
+      </a>
+    </div>
+    <nav class="foot-nav" aria-label="Footer" style="margin-top:20px">
+      <a href="index.html">Home</a><a href="banzuke.html">Banzuke</a><a href="wrestlers.html">Wrestlers</a><a href="basics.html">Basics</a><a href="history.html">History</a><a href="watch.html">Watch</a><a href="shops.html">Shops &amp; Map</a><a href="news.html">News</a> <a href="podcast.html">Podcast</a>
+    </nav>
+    <p class="credits">
+      Image credits — Ukiyo-e: Utagawa Kunisada (Toyokuni III), wrestlers at the dohyo, c.1850, the 1846 kanjin sumo panorama and the Somagahana portrait, public domain, via Wikimedia Commons / National Diet Library Digital Collections. Ryogoku Kokugikan exterior photograph via Wikimedia Commons (free licence — photographer credit on the file page). Wrestler and ceremony photographs via Wikimedia Commons: Onosato — Nigtknjetssnmc182 (CC BY-SA 4.0); Hoshoryu — A2B48 (CC BY 4.0); Kotozakura (as Kotonowaka, 2022), Aonishiki and Kirishima — TSUBAME98 (CC BY-SA 4.0; Kirishima crop by UCinternational); dohyo-iri ceremony — Simon Q (CC BY 2.0); Kokugikan interior — Gregg Tavares (CC BY 2.0). All other covers are original HAKKEYOI graphics. HAKKEYOI is an independent English-language guide and is not affiliated with the Japan Sumo Association. Buy tickets only through official channels.
+    </p>
+  </div>
+</footer>
+<script>
+(function(){
+  var hdr = document.querySelector('header.site');
+  function setHdr(){ if (hdr) document.documentElement.style.setProperty('--hdr', hdr.offsetHeight + 'px'); }
+  setHdr();
+  window.addEventListener('resize', setHdr);
+})();
+</script>
+</body>
+</html>
