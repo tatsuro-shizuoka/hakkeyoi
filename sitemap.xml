@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hakkeyoi-sumo.vercel.app/</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hakkeyoi-sumo.vercel.app/</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/banzuke</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/wrestlers</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/basics</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/watch</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/shops</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/history</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://hakkeyoi-sumo.vercel.app/news</loc><lastmod>2026-12-06</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hakkeyoi-sumo.vercel.app/news</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/podcast</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/article-20261205-asanoyama-long-road-back</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/article-20261205-nagasaki-hiradoumi</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hakkeyoi-sumo.vercel.app/article-20261207-delgerbat-all-japan</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hakkeyoi-sumo.vercel.app/article-20261207-kure-yokozuna-split</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hakkeyoi-sumo.vercel.app/article-20261207-injury-crisis-boom</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/article-20261206-chugaku-yokozuna</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/article-20261205-all-japan-championship</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hakkeyoi-sumo.vercel.app/article-20261204-his-ticket-tours</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
