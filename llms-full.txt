@@ -1,7 +1,7 @@
 # HAKKEYOI — Complete English Grand Sumo Reference
 
 Canonical domain: https://hakkeyoi-sumo.vercel.app/
-Edition date: 2026-11-29
+Edition date: 2026-12-07
 Official data sources: Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de)
 
 ## 1. Latest Tournament Results (Kyushu Basho, Nov 8–22, 2026, Fukuoka)
@@ -13,6 +13,15 @@ Official data sources: Japan Sumo Association (sumo.or.jp) and Sumo Reference (s
 - Ozeki West Kotozakura (Sadogatake stable): 8–7.
 - Sekiwake West Atamifuji (Isegahama stable): 11–4 (Outstanding Performance Prize / Shukun-sho).
 - Juryo Champion: Wakatakakage (Arashio stable, 14–1) — returning to Makuuchi for Hatsu 2027.
+
+## 1b. December 2026 — Winter Tour & News (added Dec 7, 2026)
+
+- Winter jungyo (Nov 29–Dec 20, 2026, 19 stops): sold-out crowds of ~4,000–5,000 at Iizuka (first stop in 13 years), Kure (first in 8 years) and Nagasaki; Onosato and Hoshoryu split the Dec 5–6 weekend 1–1.
+- Nine sekitori missed the tour start through injury, including kadoban ozeki Aonishiki (fractured right third toe — his fifth foot/ankle injury in nine months) and Takayasu; average makuuchi weight reached 158.8 kg (Nov 2026) vs ~110 kg before/just after WWII.
+- 75th All-Japan Sumo Championships (Dec 6, 2026, Ryogoku Kokugikan): Altangerel Delgerbat (Nippon Sport Science University) beat two-time defending champion Ikeda Shun by oshidashi — first foreign-born amateur yokozuna since 2015; top eight earn makushita tsukedashi.
+- Middle-school sumo saved: cut from the national school games after 47 years, it gets its own National Middle School Sumo Championship at the Kokugikan, Aug 21–22, 2027, keeping the "middle-school-yokozuna" title.
+- Hatsu 2027 general ticket sale opened Dec 5, 2026 (10:00 JST) via Ticket Oosumo; H.I.S. sells ticket-inclusive day trips to all six 2027 tournaments from ¥39,800 for a C chair seat.
+- Hatsu 2027 banzuke publication: December 21, 2026.
 
 ## 2. Next Tournament: Hatsu Basho 2027 (Tokyo)
 - Dates: January 10–24, 2027 (15 days)
