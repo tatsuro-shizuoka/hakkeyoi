@@ -1,6 +1,6 @@
 # HAKKEYOI — Grand Sumo in English
 
-> HAKKEYOI (`https://hakkeyoi-sumo.vercel.app/`) is an independent English-language web publication dedicated to Japanese professional sumo (Grand Sumo). All rankings, tournament results, wrestler biographies, rules diagrams, history timelines, official ticket instructions, and Ryogoku venue listings are verified against Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de) records as of November 29, 2026.
+> HAKKEYOI (`https://hakkeyoi-sumo.vercel.app/`) is an independent English-language web publication dedicated to Japanese professional sumo (Grand Sumo). All rankings, tournament results, wrestler biographies, rules diagrams, history timelines, official ticket instructions, and Ryogoku venue listings are verified against Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de) records as of December 7, 2026.
 
 ## Core Pages
 - [Home](https://hakkeyoi-sumo.vercel.app/): Front page with Kyushu 2026 results, Hatsu 2027 countdown, sanyaku banzuke excerpt, dohyo rules preview, and Ryogoku highlights.
@@ -8,10 +8,18 @@
 - [Wrestlers — All 43 Profiles](https://hakkeyoi-sumo.vercel.app/wrestlers): Detailed profiles, stables, physical measurements, career/top-division records, titles, special prizes, and CC-licensed portraits for all 42 Makuuchi wrestlers plus Juryo champion Wakatakakage.
 - [Basics — Rules, Dohyo Anatomy & Kimarite](https://hakkeyoi-sumo.vercel.app/basics): Step-by-step illustrated guide to the dohyo (4.55m tawara circle, shikiri-sen, janome sand), two ways to win, forbidden moves (kinjite), six beats of a bout, six-division pyramid, and 82 official kimarite finishes.
 - [History — 1,500 Years of Sumo](https://hakkeyoi-sumo.vercel.app/history): Chronology from Kojiki and Nihon Shoki (712–720) and Edo-period kanjin sumo ukiyo-e through the 1909 Kokugikan and the modern international era.
-- [Watch — Tickets & Hatsu 2027 Tournament Guide](https://hakkeyoi-sumo.vercel.app/watch): All six 2027 tournaments, Ryogoku Kokugikan seat tiers (Tamari, Masu-seki box, 2F Chair), official Ticket Oosumo general sale timing (December 5, 2026, 10:00 JST), 7-Eleven pickup, and morning practice options.
+- [Watch — Tickets & Hatsu 2027 Tournament Guide](https://hakkeyoi-sumo.vercel.app/watch): All six 2027 tournaments, Ryogoku Kokugikan seat tiers (Tamari, Masu-seki box, 2F Chair), official Ticket Oosumo general sale (held December 5, 2026, 10:00 JST), 7-Eleven pickup, and morning practice options.
 - [Shops & Map — 18 Verified Ryogoku & Tokyo/Osaka Places](https://hakkeyoi-sumo.vercel.app/shops): Curated directory and Google My Map of 18 currently open chanko restaurants, sumo outfitters, Sumo Museum, Edo-Tokyo Museum, Sumida Hokusai Museum, Arashio stable morning viewing, and sumo dinner theatres (excluding closed Chanko Tomoegata and Kappo Yoshiba).
 - [Podcast — HAKKEYOI: The Grand Sumo Briefing](https://hakkeyoi-sumo.vercel.app/podcast): English audio briefing on sumo news, rankings and wrestler stories, with an RSS feed for podcast apps.
 - [News — Dispatches & Features](https://hakkeyoi-sumo.vercel.app/news): Latest tournament reports, Hatsu 2027 storylines, and ticket dispatches.
+
+## Featured Dispatches (December 2026)
+- [First Foreign Champion in 11 Years: Delgerbat Wins the All-Japan Title](https://hakkeyoi-sumo.vercel.app/article-20261207-delgerbat-all-japan): Mongolian student Altangerel Delgerbat beat two-time defending champion Ikeda Shun — first foreign-born amateur yokozuna since 2015.
+- [Nine Sekitori Out: The Injury Crisis Behind Sumo's Sold-Out Boom](https://hakkeyoi-sumo.vercel.app/article-20261207-injury-crisis-boom): Record Kyushu kensho (¥158.22 million) and sold-out tournaments — with nine sekitori, including kadoban ozeki Aonishiki, out injured.
+- [Eight Years Waiting: Kure Roars Back as Onosato Takes the Finale](https://hakkeyoi-sumo.vercel.app/article-20261207-kure-yokozuna-split): First Kure tour stop since 2018 drew ~4,000 fans; Onosato beat Hoshoryu a day after losing to him in Iizuka.
+- [The Title That Must Not Die: Sumo Saves Its Middle-School Championship](https://hakkeyoi-sumo.vercel.app/article-20261206-chugaku-yokozuna): Cut from the national school games after 47 years, middle-school sumo gets its own championship at the Kokugikan in August 2027.
+- [¥39,800 for a C Chair Seat: H.I.S. Opens Sumo's Door — at a Price](https://hakkeyoi-sumo.vercel.app/article-20261204-his-ticket-tours): H.I.S. sells ticket-inclusive day trips to all six 2027 tournaments.
+- [The Longest Road Back: Asanoyama's 16-Tournament Climb to Sanyaku](https://hakkeyoi-sumo.vercel.app/article-20261205-asanoyama-long-road-back): A suspension, two knee injuries, two falls to sandanme — and a 10–5 at maegashira 1.
 
 ## Featured Dispatches (November 2026)
 - [Onosato Wins 7th Emperor's Cup in Kyushu Playoff](https://hakkeyoi-sumo.vercel.app/article-20261129-kyushu-final): Yokozuna Onosato (Nishonoseki stable) finished 13–2 and defeated Wakamotoharu by watashikomi in a championship playoff.
