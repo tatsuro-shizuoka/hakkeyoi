@@ -1,7 +1,7 @@
 # HAKKEYOI — Complete English Grand Sumo Reference
 
 Canonical domain: https://hakkeyoi-sumo.vercel.app/
-Edition date: 2026-12-07
+Edition date: 2026-12-14
 Official data sources: Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de)
 
 ## 1. Latest Tournament Results (Kyushu Basho, Nov 8–22, 2026, Fukuoka)
@@ -22,6 +22,8 @@ Official data sources: Japan Sumo Association (sumo.or.jp) and Sumo Reference (s
 - Middle-school sumo saved: cut from the national school games after 47 years, it gets its own National Middle School Sumo Championship at the Kokugikan, Aug 21–22, 2027, keeping the "middle-school-yokozuna" title.
 - Hatsu 2027 general ticket sale opened Dec 5, 2026 (10:00 JST) via Ticket Oosumo; H.I.S. sells ticket-inclusive day trips to all six 2027 tournaments from ¥39,800 for a C chair seat.
 - Hatsu 2027 banzuke publication: December 21, 2026.
+
+- Dec 8–14 dispatches: Hatsu general sale sold out within minutes of the Dec 5 10:00 JST opening; Hoshoryu's Kyushu kinboshi losses traced to his repaired right knee; Kirishima set a 66-win target for 2027 after a sumo-best 65 in 2026; Onosato resumed dohyo practice at Yao (Dec 10) and took 13 bouts against Asanoyama in Shizuoka (Dec 13), naming a third straight title as January's target; Atamifuji's Shizuoka homecoming closed his 96-year-first sanyaku year; Isegahama stable opened a new dohyo in Omihachiman, Shiga, site two of a 20-dohyo plan.
 
 ## 2. Next Tournament: Hatsu Basho 2027 (Tokyo)
 - Dates: January 10–24, 2027 (15 days)

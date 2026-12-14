@@ -491,7 +491,7 @@
             <p class="n">Hatsu Basho <small>JAN 10–24</small></p>
           </div>
           <div class="hero-fact" role="listitem">
-            <p class="k">General sale opens</p>
+            <p class="k">General sale held</p>
             <p class="n">Dec 5 <small>10:00 JST</small></p>
           </div>
           <div class="hero-fact" role="listitem">
@@ -524,7 +524,7 @@
             </div>
             <div>
               <h3>What happens next</h3>
-              <div class="wire-row"><span class="wk">Dec 5, 2026</span><span class="wv"><b>Hatsu general sale opens</b> — 10:00 JST at Ticket Oosumo. The live countdown is in the hero above.</span></div>
+              <div class="wire-row"><span class="wk">Dec 5, 2026</span><span class="wv"><b>Hatsu general sale held</b> — opened 10:00 JST at Ticket Oosumo and sold out within minutes.</span></div>
               <div class="wire-row"><span class="wk">Dec 21, 2026</span><span class="wv"><b>Official Hatsu banzuke published</b> — the January rankings. Every rank in the wrestler files below is the man's Kyushu rank until this sheet lands.</span></div>
               <div class="wire-row"><span class="wk">Jan 10–24</span><span class="wv"><b>Hatsu Basho</b> — Ryogoku Kokugikan, Tokyo. Onosato hunts a third straight title, something no one has managed since Hakuho.</span></div>
               <div class="wire-row"><span class="wk">Storyline</span><span class="wv"><b>Aonishiki is kadoban</b> — the Ukrainian ozeki's <span class="mono">7–8</span> means eight January wins or he loses the rank. <a href="#wrestlers">Meet the men to watch ↓</a></span></div>
@@ -544,11 +544,11 @@
           <div class="basho-grid" role="group" aria-label="2027 grand tournaments">
             <button type="button" class="basho" aria-pressed="true"
               data-name="Hatsu Basho" data-jp="初場所" data-venue="Ryogoku Kokugikan, Tokyo"
-              data-dates="JAN 10–24, 2027" data-sale="General sale opens Dec 5, 2026 · 10:00 JST" data-hot="1">
+              data-dates="JAN 10–24, 2027" data-sale="General sale held Dec 5, 2026 · sold out" data-hot="1">
               <span class="b-top"><span class="b-name">Hatsu</span><span class="b-jp">初場所</span></span>
               <span class="b-venue">Tokyo · Ryogoku Kokugikan</span>
               <span class="b-dates">JAN 10–24, 2027</span>
-              <span class="b-sale"><span class="flag hot">On sale Dec 5</span><span class="sel">✓ Selected</span></span>
+              <span class="b-sale"><span class="flag hot">Sold out Dec 5</span><span class="sel">✓ Selected</span></span>
             </button>
             <button type="button" class="basho" aria-pressed="false"
               data-name="Haru Basho" data-jp="春場所" data-venue="Edion Arena Osaka, Osaka"
@@ -686,7 +686,7 @@
               <div>
                 <p class="buy-sel">Your tournament</p>
                 <p class="buy-name"><span id="buyName">Hatsu Basho</span><span class="jp" id="buyJp">初場所</span></p>
-                <p class="buy-meta"><span id="buyDates">JAN 10–24, 2027</span> · <span id="buyVenue">Ryogoku Kokugikan, Tokyo</span><br /><b id="buySale">General sale opens Dec 5, 2026 · 10:00 JST</b></p>
+                <p class="buy-meta"><span id="buyDates">JAN 10–24, 2027</span> · <span id="buyVenue">Ryogoku Kokugikan, Tokyo</span><br /><b id="buySale">General sale held Dec 5, 2026 · sold out</b></p>
               </div>
               <div class="buy-side">
                 <a class="btn btn-gold" href="https://sumo.pia.jp/en" target="_blank" rel="noopener">Ticket Oosumo — Official ↗</a>
@@ -1129,7 +1129,7 @@
 
     <!-- sticky ticket bar (phones) -->
     <div class="sticky-cta">
-      <p class="s-meta"><b>Dec 5 · 10:00 JST</b>General sale — Ticket Oosumo</p>
+      <p class="s-meta"><b>Jan 10–24 · Tokyo</b>Hatsu Basho — Ryogoku Kokugikan</p>
       <a class="btn btn-gold btn-sm" href="https://sumo.pia.jp/en" target="_blank" rel="noopener">Tickets — Official ↗</a>
     </div>
 
@@ -1152,7 +1152,7 @@
               : 'Today <small>10:00 JST</small>';
           } else if (now < basho) {
             var d2 = jstDay(basho) - jstDay(now);
-            el.innerHTML = 'On sale now <small>' + d2 + ' DAYS TO HATSU</small>';
+            el.innerHTML = d2 + ' days <small>TO HATSU</small>';
           } else {
             el.innerHTML = 'Hatsu is on <small>JAN 10–24</small>';
           }
