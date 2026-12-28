@@ -1,7 +1,7 @@
 # HAKKEYOI — Complete English Grand Sumo Reference
 
 Canonical domain: https://hakkeyoi-sumo.vercel.app/
-Edition date: 2026-12-21
+Edition date: 2026-12-28
 Official data sources: Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de)
 
 ## 1. Latest Tournament Results (Kyushu Basho, Nov 8–22, 2026, Fukuoka)
@@ -26,6 +26,8 @@ Official data sources: Japan Sumo Association (sumo.or.jp) and Sumo Reference (s
 - Dec 8–14 dispatches: Hatsu general sale sold out within minutes of the Dec 5 10:00 JST opening; Hoshoryu's Kyushu kinboshi losses traced to his repaired right knee; Kirishima set a 66-win target for 2027 after a sumo-best 65 in 2026; Onosato resumed dohyo practice at Yao (Dec 10) and took 13 bouts against Asanoyama in Shizuoka (Dec 13), naming a third straight title as January's target; Atamifuji's Shizuoka homecoming closed his 96-year-first sanyaku year; Isegahama stable opened a new dohyo in Omihachiman, Shiga, site two of a 20-dohyo plan.
 
 - Dec 15–21 dispatches: the January 2027 banzuke was published Dec 21 — Asahifuji (East M17) reached makuuchi in seven tournaments, fastest since 1958; Asanoyama returned to sekiwake after 32 tournaments; Kitanowaka took the name Kitanofuji; Aonishiki is kadoban. The winter tour ended Dec 19–20 in Uruma, Okinawa (sold out, ~3,500). The Sumo Museum is closed Dec 18–31. Onosato ended 2026 with back-to-back titles; Hoshoryu went 37–24 with 11 straight title-less tournaments.
+
+- Dec 22–28 dispatches: the makuuchi championship prize doubles to ¥20 million from January (first salary rise in eight years); kadoban ozeki Aonishiki had not resumed full training by Dec 23 with a broken toe; Atamifuji measured 205 kg, joint-heaviest sekitori; Hoshoryu missed Dec 23 training with a fever and returned Dec 25 winning 15 practice bouts; a gyoji was dismissed Dec 24 over ¥550,000 of dohyo-matsuri funds; Onosato opened training Dec 24 (170 teppo) targeting a first January title and a 15–0; the Grand Sumo Exhibition brings the Sumo Museum's 30,000 items to the Kokugikan arena in June 2027; Kazekeno is Ehime's first new makuuchi wrestler in 31 years; Wakatakakage ended 2026 back in makuuchi after leg surgery. Hatsu Basho: Jan 10–24, 2027, Ryogoku Kokugikan.
 
 ## 2. Next Tournament: Hatsu Basho 2027 (Tokyo)
 - Dates: January 10–24, 2027 (15 days)

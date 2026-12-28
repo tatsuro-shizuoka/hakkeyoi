@@ -1,6 +1,6 @@
 # HAKKEYOI — Grand Sumo in English
 
-> HAKKEYOI (`https://hakkeyoi-sumo.vercel.app/`) is an independent English-language web publication dedicated to Japanese professional sumo (Grand Sumo). All rankings, tournament results, wrestler biographies, rules diagrams, history timelines, official ticket instructions, and Ryogoku venue listings are verified against Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de) records as of December 21, 2026.
+> HAKKEYOI (`https://hakkeyoi-sumo.vercel.app/`) is an independent English-language web publication dedicated to Japanese professional sumo (Grand Sumo). All rankings, tournament results, wrestler biographies, rules diagrams, history timelines, official ticket instructions, and Ryogoku venue listings are verified against Japan Sumo Association (sumo.or.jp) and Sumo Reference (sumodb.sumogames.de) records as of December 28, 2026.
 
 ## Core Pages
 - [Home](https://hakkeyoi-sumo.vercel.app/): Front page with Kyushu 2026 results, Hatsu 2027 countdown, sanyaku banzuke excerpt, dohyo rules preview, and Ryogoku highlights.
@@ -12,6 +12,14 @@
 - [Shops & Map — 18 Verified Ryogoku & Tokyo/Osaka Places](https://hakkeyoi-sumo.vercel.app/shops): Curated directory and Google My Map of 18 currently open chanko restaurants, sumo outfitters, Sumo Museum, Edo-Tokyo Museum, Sumida Hokusai Museum, Arashio stable morning viewing, and sumo dinner theatres (excluding closed Chanko Tomoegata and Kappo Yoshiba).
 - [Podcast — HAKKEYOI: The Grand Sumo Briefing](https://hakkeyoi-sumo.vercel.app/podcast): English audio briefing on sumo news, rankings and wrestler stories, with an RSS feed for podcast apps.
 - [News — Dispatches & Features](https://hakkeyoi-sumo.vercel.app/news): Latest tournament reports, Hatsu 2027 storylines, and ticket dispatches.
+
+## Featured Dispatches (December 22–28, 2026)
+- [Twenty Million Yen: Sumo Doubles Its Championship Prize](https://hakkeyoi-sumo.vercel.app/article-20261222-prize-money-doubles-20-million): From January a makuuchi championship is worth ¥20 million, double the ¥10 million set in 1994; salaries rise for the first time in eight years.
+- ["I Haven't Trained Yet": Aonishiki's Broken Toe and the Kadoban Clock](https://hakkeyoi-sumo.vercel.app/article-20261223-aonishiki-not-training-kadoban): Ozeki Aonishiki had not resumed full training 19 days before a kadoban January; the fracture came around Day 8 in Kyushu.
+- [205 Kilos: Atamifuji Is Now Sumo's Joint-Heaviest Man](https://hakkeyoi-sumo.vercel.app/article-20261224-atamifuji-205-kilos-heaviest): Official measurements put sekiwake Atamifuji at 205 kg; Onosato trimmed to 185, Hoshoryu rose to 150.
+- [30,000 Treasures: The Grand Sumo Exhibition, June 2027](https://hakkeyoi-sumo.vercel.app/article-20261226-grand-sumo-exhibition-30000-treasures): The Sumo Museum's 30,000-item collection fills the Kokugikan arena for three days next June.
+- ["I Couldn't Beat a Sandanme Wrestler": Onosato on the Year He Stopped Watching Sumo](https://hakkeyoi-sumo.vercel.app/article-20261228-onosato-couldnt-beat-sandanme): Yokozuna Onosato admitted his shoulder injury left him unable to beat a fourth-division wrestler in 2026.
+- [Eight Wins, One Leg Saved: Wakatakakage Ends 2026 Back Where He Belongs](https://hakkeyoi-sumo.vercel.app/article-20261228-wakatakakage-eight-one-final-practice): Wakatakakage closed the year 8–1 in practice, months after a leg condition that threatened amputation.
 
 ## Featured Dispatches (December 15–21, 2026)
 - [Seven Tournaments: Asahifuji Reaches Makuuchi Faster Than Anyone Since 1958](https://hakkeyoi-sumo.vercel.app/article-20261221-asahifuji-fastest-makuuchi): The January banzuke puts Mongolian Asahifuji, 24, at East Maegashira 17 seven tournaments after his debut.
